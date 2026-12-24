@@ -1,127 +1,311 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
+<html lang="en" data-root="../">
+  <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Soil Assessment Project</title>
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <link rel="stylesheet" href="../css/global.css">    
-    <link rel="stylesheet" href="../css/soils.css">
-</head>
-    <!-- Other meta tags, stylesheets, etc. -->
+    <title>Soil Erosion Modelling with the USLE in ArcGIS Pro | Boineelo Moyo</title>
+    <meta name="description" content="Case study: implementing the Universal Soil Loss Equation (USLE) in ArcGIS Pro to model soil erosion in the Cibodas Biosphere Reserve, West Java, Indonesia.">
+    <meta name="author" content="Boineelo Moyo">
+    <link rel="canonical" href="https://boineelomoyo.github.io/Portfolio/pages/soil_prj.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Boineelo Moyo">
+    <meta property="og:title" content="Soil Erosion Modelling with the USLE in ArcGIS Pro | Boineelo Moyo">
+    <meta property="og:description" content="Case study: implementing the Universal Soil Loss Equation (USLE) in ArcGIS Pro to model soil erosion in the Cibodas Biosphere Reserve, West Java, Indonesia.">
+    <meta property="og:url" content="https://boineelomoyo.github.io/Portfolio/pages/soil_prj.html">
+    <meta property="og:image" content="https://boineelomoyo.github.io/Portfolio/assets/soil_loss.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:creator" content="@BoineeloMoyo">
+    <meta name="twitter:title" content="Soil Erosion Modelling with the USLE in ArcGIS Pro | Boineelo Moyo">
+    <meta name="twitter:description" content="Case study: implementing the Universal Soil Loss Equation (USLE) in ArcGIS Pro to model soil erosion in the Cibodas Biosphere Reserve, West Java, Indonesia.">
+    <meta name="twitter:image" content="https://boineelomoyo.github.io/Portfolio/assets/soil_loss.png">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://boineelomoyo.github.io/Portfolio/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Work",
+          "item": "https://boineelomoyo.github.io/Portfolio/pages/all_project.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Soil erosion with the USLE",
+          "item": "https://boineelomoyo.github.io/Portfolio/pages/soil_prj.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Implementing the USLE to model soil erosion in Indonesia",
+      "description": "Case study: implementing the Universal Soil Loss Equation (USLE) in ArcGIS Pro to model soil erosion in the Cibodas Biosphere Reserve, West Java, Indonesia.",
+      "image": "https://boineelomoyo.github.io/Portfolio/assets/soil_loss.png",
+      "dateCreated": "2021",
+      "author": {
+        "@id": "https://boineelomoyo.github.io/Portfolio/#person"
+      },
+      "about": [
+        "Universal Soil Loss Equation",
+        "Soil erosion",
+        "GIS",
+        "ArcGIS Pro",
+        "Cibodas Biosphere Reserve"
+      ],
+      "mainEntityOfPage": "https://boineelomoyo.github.io/Portfolio/pages/soil_prj.html",
+      "inLanguage": "en"
+    }
+  ]
+}
+    </script>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26' fill='none' stroke='%23a4683c' stroke-width='1.6'%3E%3Cellipse cx='13' cy='13' rx='10.5' ry='8.6' transform='rotate(-20 13 13)'/%3E%3Cellipse cx='12.2' cy='13.4' rx='6.3' ry='4.9' transform='rotate(-20 12.2 13.4)'/%3E%3Cellipse cx='11.6' cy='13.8' rx='2.4' ry='1.7' transform='rotate(-20 11.6 13.8)'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wdth,wght@75..100,300..800&display=swap" rel="stylesheet">
+    <script>
+      (function (d) {
+        var t = null;
+        try { t = localStorage.getItem("theme"); } catch (e) {}
+        if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        d.dataset.theme = t;
+        d.classList.add("js");
+        if (!("CSSViewTransitionRule" in window)) d.classList.add("no-vt");
+      })(document.documentElement);
+    </script>
+    <link rel="stylesheet" href="../css/site.css">
+
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-KDEZGFRWG4"></script>
     <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-KDEZGFRWG4');
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-KDEZGFRWG4');
     </script>
-<body>
+  </head>
 
-    <header>
-        <a href="../pages/all_project.html" class="logo">Back to All Projects</a>
-      </header>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
 
-    <div class="project-container">
-        <h1 class="project-title">Implementing the USLE to Model Soil Erosion in Indonesia.</h1>
-        <ul class="project-info-list">
-            <li><strong>Completed In:</strong> 2021</li>
-            <li><strong>Context:</strong> GIS Practice week for the Masters Program.</li>
-            <li><strong>Tools:</strong> ArcGIS Pro, QGIS, Python</li>
-        </ul>
-    
-        <div class="project-grid">
-            <!-- Block 1: Introduction, Objectives on Left, Image on Right -->
-            <div class="block left-block">
-                <h2>Introduction & Objectives</h2>
-                <p>This project employed the Universal Soil Loss Equation (USLE) to model soil erosion in the 
-                    Cibodas Biosphere Reserve, West Java, Indonesia. The study analyzed the impact of rainfall, 
-                    terrain, and land use on soil degradation, focusing on the region's diverse slopes and 
-                    elevation-dependent rainfall patterns. The model gives an estimate of the total amount of soil loss resulting 
-                    from sheet or rill erosion per hectare per year. By integrating environmental and anthropogenic factors, 
-                    the project identified areas with high potential and actual soil loss, providing insights into sustainable 
-                    land management practices in erosion-prone regions.</p>
-                    <div class="equation">A = R x K x LS x C x P</div>
+    <header class="site-header">
+      <div class="wrap site-header__inner">
+        <a class="brand" href="../index.html" aria-label="Boineelo Moyo, home">
+          <svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+            <ellipse cx="13" cy="13" rx="10.5" ry="8.6" transform="rotate(-20 13 13)"/>
+            <ellipse cx="12.2" cy="13.4" rx="6.3" ry="4.9" transform="rotate(-20 12.2 13.4)"/>
+            <ellipse cx="11.6" cy="13.8" rx="2.4" ry="1.7" transform="rotate(-20 11.6 13.8)"/>
+          </svg>
+          <span>Boineelo Moyo</span>
+        </a>
 
-                    <div class="objectives">
-                        <h3>Objectives</h3>
-                        <ul>
-                            <li>Calculate the rainfall factor (R-factor) using the Ordinary Least Squares (OLS)</li>
-                            <li>Derive the topographic factor (LS-factor) from terrain data.</li>
-                            <li>Develop attribute maps for soil erodibility (K-factor) and management practices (C and P factors)</li>
-                            <li>Estimate potential soil loss across different land uses.</li>
-                            <li>Quantify actual soil loss for various land uses.</li>
-                        </ul>
-                    </div>
-            </div>
+        <nav class="nav" id="nav" aria-label="Primary">
+          <a class="nav__link" href="all_project.html" aria-current="page">Work</a>
+          <a class="nav__link" href="../index.html#expertise">Expertise</a>
+          <a class="nav__link" href="../index.html#experience">Experience</a>
+          <a class="nav__link" href="about.html">About</a>
+          <a class="nav__link" href="../index.html#contact">Contact</a>
+        </nav>
 
-            <div class="block right-block image">
-                <img src="../assets/soil_loss.png" alt="Project Image">
-            </div>
-
-            <!-- Block 2: Methodology on Left, Workflow Image on Right -->
-            <div class="block left-block">
-                <h2>Methodology</h2>
-                <p>To understand the distribution and accessibility of green free spaces and their significance to
-                    happiness in suburbia, the following methodology was adopted, </p>
-                    <div class="methodology">
-                    <ul>
-                        <li>R-Factor (Rainfall Erosivity):
-                            Rainfall erosivity index was calculated with a regression analysis using the Ordinary Least Squares (OLS) tool 
-                            to measure the intensity of rainfall and its runoff potential and its dependence on elevation. </li>
-                        <li>K-Factor (Soil Erodibility):
-                            The K-factor assesses soil susceptibility to erosion, based on soil characteristics. Soil data were joined 
-                            with K-factor values, and the resulting polygons were converted to raster. </li>
-                        <li>SL-Factor (Topographic Factor):
-                            The SL-factor evaluates the influence of slope length and steepness on erosion. Contour lines were 
-                            converted to raster, and slope was generated, followed by low-pass filtering to reduce noise. </li>
-                        <li>C and P Factors (Crop and Management Factors):
-                            C and P factors reflect land-use impacts on soil erosion. Provided CP values were joined with 
-                            land-use data and converted to raster for analysis. </li>
-                    </ul>
-                </div>
-            </div>
-            <div class="block right-block image">
-                <img src="../assets/USLE.drawio.png" alt="Methodology Workflow">
-            </div>
-
+        <div class="header-tools">
+          <button type="button" class="icon-btn theme-toggle" aria-label="Switch theme">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+              <mask id="moon-mask"><rect width="24" height="24" fill="#fff"/><circle class="moon-mask" cx="17" cy="7" r="6" fill="#000"/></mask>
+              <circle class="sun-disc" cx="12" cy="12" r="5" fill="currentColor" stroke="none" mask="url(#moon-mask)"/>
+              <g class="sun-rays"><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g>
+            </svg>
+          </button>
+          <button type="button" class="icon-btn menu-btn" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+            <span></span><span></span>
+          </button>
         </div>
+      </div>
+      <span class="progress" aria-hidden="true"></span>
+    </header>
 
-        <!-- Results and Discussion Section -->
-        <div class="results-discussion">
-            <h2>Results & Discussion</h2>
-            <div class="results-images">
-                <img src="../assets/r_factor.png" alt="Result Image 1">
-                <img src="../assets/ls_factor.png" alt="Result Image 2">
-                <img src="../assets/p_factor.png" alt="Result Image 3">
-                <img src="../assets/slope.png" alt="Result Image 4">
-            </div>
-            <div class="discussion">
-                <p>
-                    Annual rainfall per year was calculated as: <span class="equation">P_rainfall = - 365,875.5281 – 2.026832X + 0.041915Y + 0.0674449Z</span>. 
-                    After getting P, the R-factor was calculated using the formula: <span class="equation">R = 38.5 + 0.35P.</span> 
-                    The slope length (L) of Cibodas Biosphere Reserve was calculated from the slope (S) value using formula: <span class="equation">L = 0.4S + 40.</span> 
-                    The SL factor was then calaculated using the calculated L value. The formula used for calculating the LS value was: <span class="equation">SL = (L/22.13)m(65.41 sin2 s + 4.56 sin s + 0.065).</span> 
-                </p>
-            </div>
+    <main id="main">
+      <article>
+        <header class="page-hero" style="padding-bottom:0">
+          <canvas class="contour" data-contour data-seed="11" aria-hidden="true"></canvas>
+          <div class="wrap">
+            <p class="crumbs label" data-reveal><a href="../index.html">Home</a><span aria-hidden="true">/</span><a href="all_project.html">Work</a><span aria-hidden="true">/</span><span>Case study</span></p>
+            <h1 class="display" data-reveal style="--i:1">Implementing the USLE to model <strong>soil erosion</strong> in Indonesia</h1>
+            <p class="lede" data-reveal style="--i:2">Estimating how much soil the Cibodas Biosphere Reserve in West Java loses each year, and where, by combining rainfall, soil, terrain and land-use data.</p>
 
-                <div class="results">
-                <img src="../assets/potential_loss.png" alt="Result Image 1">
-                <img src="../assets/actual_loss.png" alt="Result Image 2">
+            <dl class="case-meta" data-reveal style="--i:3">
+              <div><dt class="label">Completed</dt><dd class="num">2021</dd></div>
+              <div><dt class="label">Context</dt><dd>GIS practice week, M.Sc. programme</dd></div>
+              <div><dt class="label">Tools</dt><dd>ArcGIS Pro, QGIS, Python</dd></div>
+              <div><dt class="label">Location</dt><dd class="num">West Java · 6.8°S 107.0°E</dd></div>
+            </dl>
+
+            <div class="case-hero">
+              <figure class="figure">
+                <button type="button" class="figure__btn" aria-label="Enlarge figure: Potential soil loss for each land use">
+                  <img src="../assets/soil_loss.webp" alt="Map of potential soil loss for each land use in the Cibodas Biosphere Reserve" width="1322" height="1128" fetchpriority="high">
+                </button>
+                <figcaption>Potential soil loss for each land use in the Cibodas Biosphere Reserve, Indonesia.</figcaption>
+              </figure>
             </div>
-            <div class="discussion">
-                <p>
-                    The modeling revealed that crater land zones exhibit the highest potential soil loss, exceeding 61 tonnes per hectare annually, 
-                    while fish ponds and 3x rice and vegetation zones had the lowest losses. Actual soil loss was also highest in crater zones, with 82 and 22 tonnes
-                    per hectare annually for Lahar and Shrub, respectively. Conversely, mixed gardens and national park forests experienced minimal soil loss, below 
-                    1 kg per hectare annually. The elevated soil loss in crater zones is likely attributable to high elevation, leading to increased rainfall and runoff.
-                    Mitigation measures are recommended to address the significant soil erosion in these areas.
+          </div>
+        </header>
+
+        <div class="wrap case-body">
+          <nav class="toc" aria-label="On this page">
+            <p class="label">On this page</p>
+            <ol>
+              <li><a href="#overview">Overview</a></li>
+              <li><a href="#method">Methodology</a></li>
+              <li><a href="#results">Results</a></li>
+              <li><a href="#discussion">Discussion</a></li>
+            </ol>
+          </nav>
+
+          <div>
+            <section class="case-section" id="overview">
+              <h2 class="title" data-reveal>Introduction and <strong>objectives</strong></h2>
+              <div class="prose" data-reveal>
+                <p>This project employed the Universal Soil Loss Equation (USLE) to model soil erosion in the Cibodas Biosphere Reserve, West Java, Indonesia. The study analysed the impact of rainfall, terrain and land use on soil degradation, focusing on the region’s diverse slopes and elevation-dependent rainfall patterns.</p>
+                <p>The model gives an estimate of the total amount of soil loss resulting from sheet or rill erosion per hectare per year. By integrating environmental and anthropogenic factors, the project identified areas with high potential and actual soil loss, providing insights into sustainable land management practices in erosion-prone regions.</p>
+              </div>
+
+              <div class="equation" data-reveal>
+                <p class="label">The equation · select a factor</p>
+                <p class="equation__line" style="margin-top:14px">
+                  <button type="button" class="factor" data-name="A · Annual soil loss" data-desc="The estimated amount of soil lost through sheet or rill erosion, per hectare per year.">A</button>
+                  <span class="op">=</span>
+                  <button type="button" class="factor" data-name="R · Rainfall erosivity" data-desc="Calculated with a regression analysis using the Ordinary Least Squares (OLS) tool, to measure the intensity of rainfall, its runoff potential and its dependence on elevation.">R</button>
+                  <span class="op">×</span>
+                  <button type="button" class="factor" data-name="K · Soil erodibility" data-desc="How susceptible the soil is to erosion, based on its characteristics. Soil data were joined with K-factor values and the resulting polygons converted to raster.">K</button>
+                  <span class="op">×</span>
+                  <button type="button" class="factor" data-name="LS · Topographic factor" data-desc="The influence of slope length and steepness on erosion. Contour lines were converted to raster and slope was generated, followed by low-pass filtering to reduce noise.">LS</button>
+                  <span class="op">×</span>
+                  <button type="button" class="factor" data-name="C · Crop cover" data-desc="How land use and crop cover affect erosion. Provided CP values were joined with land-use data and converted to raster for analysis.">C</button>
+                  <span class="op">×</span>
+                  <button type="button" class="factor" data-name="P · Support practice" data-desc="How management practices affect erosion. Provided CP values were joined with land-use data and converted to raster for analysis.">P</button>
                 </p>
-            </div> 
+                <div class="equation__detail" aria-live="polite"></div>
+              </div>
+
+              <h3 data-reveal>Objectives</h3>
+              <ul class="ticks" data-reveal>
+                <li>Calculate the rainfall factor (R-factor) using Ordinary Least Squares (OLS).</li>
+                <li>Derive the topographic factor (LS-factor) from terrain data.</li>
+                <li>Develop attribute maps for soil erodibility (K-factor) and management practices (C and P factors).</li>
+                <li>Estimate potential soil loss across different land uses.</li>
+                <li>Quantify actual soil loss for various land uses.</li>
+              </ul>
+            </section>
+
+            <section class="case-section" id="method">
+              <h2 class="title" data-reveal>Methodology</h2>
+              <div class="prose" data-reveal>
+                <p>Each USLE factor was derived as its own layer from rainfall, soil, land-use and elevation data, then combined into annual soil loss.</p>
+              </div>
+              <div class="block-gap" style="max-width: 680px">
+                <figure class="figure" data-reveal>
+                <button type="button" class="figure__btn" aria-label="Enlarge figure: Workflow from input data to annual soil loss.">
+                  <img src="../assets/USLE.drawio.webp" alt="Workflow diagram: rainfall, soil, Sentinel LULC and DEM data feed the R, K, C, P and LS factors, which combine into annual soil loss" width="626" height="461" loading="lazy" decoding="async">
+                </button>
+                <figcaption>Workflow from input data to annual soil loss.</figcaption>
+              </figure>
+              </div>
+              <ul class="ticks block-gap" data-reveal>
+                <li><strong>R-factor, rainfall erosivity.</strong> The rainfall erosivity index was calculated with a regression analysis using the Ordinary Least Squares (OLS) tool to measure the intensity of rainfall, its runoff potential and its dependence on elevation.</li>
+                <li><strong>K-factor, soil erodibility.</strong> The K-factor assesses soil susceptibility to erosion based on soil characteristics. Soil data were joined with K-factor values, and the resulting polygons were converted to raster.</li>
+                <li><strong>LS-factor, topography.</strong> The LS-factor evaluates the influence of slope length and steepness on erosion. Contour lines were converted to raster and slope was generated, followed by low-pass filtering to reduce noise.</li>
+                <li><strong>C and P factors, crop and management.</strong> C and P factors reflect land-use impacts on soil erosion. Provided CP values were joined with land-use data and converted to raster for analysis.</li>
+              </ul>
+            </section>
+
+            <section class="case-section" id="results">
+              <h2 class="title" data-reveal>Results</h2>
+              <div class="gallery">
+                <figure class="figure" data-reveal>
+                <button type="button" class="figure__btn" aria-label="Enlarge figure: R-factor: rainfall erosivity.">
+                  <img src="../assets/r_factor.webp" alt="Map of the R-factor" width="980" height="1034" loading="lazy" decoding="async">
+                </button>
+                <figcaption>R-factor: rainfall erosivity.</figcaption>
+              </figure>
+                <figure class="figure" data-reveal>
+                <button type="button" class="figure__btn" aria-label="Enlarge figure: LS-factor: slope length and steepness.">
+                  <img src="../assets/ls_factor.webp" alt="Map of the LS-factor" width="908" height="1042" loading="lazy" decoding="async">
+                </button>
+                <figcaption>LS-factor: slope length and steepness.</figcaption>
+              </figure>
+                <figure class="figure" data-reveal>
+                <button type="button" class="figure__btn" aria-label="Enlarge figure: P-factor: support practice.">
+                  <img src="../assets/p_factor.webp" alt="Map of the P-factor" width="934" height="1092" loading="lazy" decoding="async">
+                </button>
+                <figcaption>P-factor: support practice.</figcaption>
+              </figure>
+                <figure class="figure" data-reveal>
+                <button type="button" class="figure__btn" aria-label="Enlarge figure: L-factor: slope length.">
+                  <img src="../assets/slope.webp" alt="Map of the L-factor, slope length in metres" width="972" height="1094" loading="lazy" decoding="async">
+                </button>
+                <figcaption>L-factor: slope length.</figcaption>
+              </figure>
+              </div>
+              <div class="prose" data-reveal>
+                <p>Annual rainfall was calculated as <span class="formula">P = −365,875.5281 − 2.026832X + 0.041915Y + 0.0674449Z</span>. With P known, the R-factor followed from <span class="formula">R = 38.5 + 0.35P</span>.</p>
+                <p>The slope length (L) of the Cibodas Biosphere Reserve was calculated from the slope (S) using <span class="formula">L = 0.4S + 40</span>, and the LS-factor from the calculated L value using <span class="formula">LS = (L / 22.13)<sup>m</sup> (65.41 sin² s + 4.56 sin s + 0.065)</span>.</p>
+              </div>
+              <div class="gallery gallery--two">
+                <figure class="figure" data-reveal>
+                <button type="button" class="figure__btn" aria-label="Enlarge figure: Potential soil loss.">
+                  <img src="../assets/potential_loss.webp" alt="Map of potential soil loss per land use" width="1938" height="1136" loading="lazy" decoding="async">
+                </button>
+                <figcaption>Potential soil loss.</figcaption>
+              </figure>
+                <figure class="figure" data-reveal>
+                <button type="button" class="figure__btn" aria-label="Enlarge figure: Actual soil loss.">
+                  <img src="../assets/actual_loss.webp" alt="Map of actual soil loss per land use" width="1926" height="1142" loading="lazy" decoding="async">
+                </button>
+                <figcaption>Actual soil loss.</figcaption>
+              </figure>
+              </div>
+            </section>
+
+            <section class="case-section" id="discussion">
+              <h2 class="title" data-reveal>Discussion</h2>
+              <dl class="stat-row" data-reveal>
+                <div><dt class="fact__value num">&gt; 61<span>t / ha / yr</span></dt><dd class="fact__label">Highest potential soil loss, in crater land zones</dd></div>
+                <div><dt class="fact__value num">82<span>t / ha / yr</span></dt><dd class="fact__label">Actual soil loss for Lahar</dd></div>
+                <div><dt class="fact__value num">22<span>t / ha / yr</span></dt><dd class="fact__label">Actual soil loss for Shrub</dd></div>
+                <div><dt class="fact__value num">&lt; 1<span>kg / ha / yr</span></dt><dd class="fact__label">Mixed gardens and national park forest</dd></div>
+              </dl>
+              <div class="prose" data-reveal>
+                <p>The modelling revealed that crater land zones exhibit the highest potential soil loss, exceeding 61 tonnes per hectare annually, while fish ponds and 3x rice and vegetation zones had the lowest losses. Actual soil loss was also highest in crater zones, with 82 and 22 tonnes per hectare annually for Lahar and Shrub, respectively.</p>
+                <p>Conversely, mixed gardens and national park forests experienced minimal soil loss, below 1 kg per hectare annually. The elevated soil loss in crater zones is likely attributable to high elevation, leading to increased rainfall and runoff. Mitigation measures are recommended to address the significant soil erosion in these areas.</p>
+              </div>
+            </section>
+          </div>
         </div>
-            
-    </div>
-    
-</body>
+      </article>
+
+      <section class="wrap">
+        <nav class="pager" aria-label="More work">
+          <a href="green_spaces.html"><span class="label">Next case study</span><strong>Green free spaces in Kirchheim unter Teck</strong></a>
+          <a href="all_project.html"><span class="label">Back to</span><strong>All projects</strong></a>
+        </nav>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap site-footer__inner">
+        <p>© <span data-year>2026</span> Boineelo Moyo. All rights reserved.</p>
+        <a href="#main">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <script src="../js/site.js"></script>
+  </body>
 </html>

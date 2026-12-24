@@ -1,145 +1,204 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Me - Boineelo Moyo</title>
-  <link rel="stylesheet" href="../css/about.css"> 
-  <link rel="stylesheet" href="../css/global.css">
-  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-</head>
+<html lang="en" data-root="../">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Boineelo Moyo | Spatial Data Scientist in Germany</title>
+    <meta name="description" content="Data scientist at the Thünen Institute in Germany building ETL pipelines and geospatial data solutions. M.Sc. Geoinformatics, certified environmental practitioner.">
+    <meta name="author" content="Boineelo Moyo">
+    <link rel="canonical" href="https://boineelomoyo.github.io/Portfolio/pages/about.html">
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="Boineelo Moyo">
+    <meta property="og:title" content="About Boineelo Moyo | Spatial Data Scientist in Germany">
+    <meta property="og:description" content="Data scientist at the Thünen Institute in Germany building ETL pipelines and geospatial data solutions. M.Sc. Geoinformatics, certified environmental practitioner.">
+    <meta property="og:url" content="https://boineelomoyo.github.io/Portfolio/pages/about.html">
+    <meta property="og:image" content="https://boineelomoyo.github.io/Portfolio/assets/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:creator" content="@BoineeloMoyo">
+    <meta name="twitter:title" content="About Boineelo Moyo | Spatial Data Scientist in Germany">
+    <meta name="twitter:description" content="Data scientist at the Thünen Institute in Germany building ETL pipelines and geospatial data solutions. M.Sc. Geoinformatics, certified environmental practitioner.">
+    <meta name="twitter:image" content="https://boineelomoyo.github.io/Portfolio/assets/og-image.jpg">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://boineelomoyo.github.io/Portfolio/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "About",
+          "item": "https://boineelomoyo.github.io/Portfolio/pages/about.html"
+        }
+      ]
+    },
+    {
+      "@type": "ProfilePage",
+      "url": "https://boineelomoyo.github.io/Portfolio/pages/about.html",
+      "mainEntity": {
+        "@id": "https://boineelomoyo.github.io/Portfolio/#person"
+      }
+    }
+  ]
+}
+    </script>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26' fill='none' stroke='%23a4683c' stroke-width='1.6'%3E%3Cellipse cx='13' cy='13' rx='10.5' ry='8.6' transform='rotate(-20 13 13)'/%3E%3Cellipse cx='12.2' cy='13.4' rx='6.3' ry='4.9' transform='rotate(-20 12.2 13.4)'/%3E%3Cellipse cx='11.6' cy='13.8' rx='2.4' ry='1.7' transform='rotate(-20 11.6 13.8)'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wdth,wght@75..100,300..800&display=swap" rel="stylesheet">
+    <script>
+      (function (d) {
+        var t = null;
+        try { t = localStorage.getItem("theme"); } catch (e) {}
+        if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        d.dataset.theme = t;
+        d.classList.add("js");
+        if (!("CSSViewTransitionRule" in window)) d.classList.add("no-vt");
+      })(document.documentElement);
+    </script>
+    <link rel="stylesheet" href="../css/site.css">
 
-  <!-- Other meta tags, stylesheets, etc. -->
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KDEZGFRWG4"></script>
-  <script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-KDEZGFRWG4"></script>
+    <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-KDEZGFRWG4');
-  </script>
+    </script>
+  </head>
 
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
 
-<body>
+    <header class="site-header">
+      <div class="wrap site-header__inner">
+        <a class="brand" href="../index.html" aria-label="Boineelo Moyo, home">
+          <svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+            <ellipse cx="13" cy="13" rx="10.5" ry="8.6" transform="rotate(-20 13 13)"/>
+            <ellipse cx="12.2" cy="13.4" rx="6.3" ry="4.9" transform="rotate(-20 12.2 13.4)"/>
+            <ellipse cx="11.6" cy="13.8" rx="2.4" ry="1.7" transform="rotate(-20 11.6 13.8)"/>
+          </svg>
+          <span>Boineelo Moyo</span>
+        </a>
 
-      <!-- Logo -->
-  <a href="../index.html" class="logo">Home Page</a>
+        <nav class="nav" id="nav" aria-label="Primary">
+          <a class="nav__link" href="all_project.html">Work</a>
+          <a class="nav__link" href="../index.html#expertise">Expertise</a>
+          <a class="nav__link" href="../index.html#experience">Experience</a>
+          <a class="nav__link" href="about.html" aria-current="page">About</a>
+          <a class="nav__link" href="../index.html#contact">Contact</a>
+        </nav>
 
-  <!-- About Section Content -->
-  <section class="about">
-    <div class="about-img">
-      <div class="spinner">
-        <div class="img-item">
-          <img src="../assets/bm.png" alt="">
+        <div class="header-tools">
+          <button type="button" class="icon-btn theme-toggle" aria-label="Switch theme">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+              <mask id="moon-mask"><rect width="24" height="24" fill="#fff"/><circle class="moon-mask" cx="17" cy="7" r="6" fill="#000"/></mask>
+              <circle class="sun-disc" cx="12" cy="12" r="5" fill="currentColor" stroke="none" mask="url(#moon-mask)"/>
+              <g class="sun-rays"><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g>
+            </svg>
+          </button>
+          <button type="button" class="icon-btn menu-btn" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+            <span></span><span></span>
+          </button>
         </div>
       </div>
-    </div>
+      <span class="progress" aria-hidden="true"></span>
+    </header>
 
-    <div class="about-content">
-      <h2 class="heading">About <span>Me</span></h2>
-      <h3>Geospatial Developer</h3>
-      <p>
-        My name is Boineelo, which means Dedication. I hold an M.Sc in Geoinformatics and a double major BA in Environmental Sciences and Archaeology – a unique mix, I know! I’m a dedicated geospatial developer and a certified Environmental Practitioner with the 
-        <a href="https://eapb.org.bw" target="_blank">Botswana Environmental Assessment Practitioners Board (EAPB)</a> as well as a professional archaeologist registered with the Botswana National Museum.
-      </p>
-
-      <p>
-        Currently, I work as a Data Scientist at the <a href="https://www.thuenen.de/en/institutes/rural-studies/staff/technical-staff/moyo-boineelo-m-sc" target="_blank">Thünen Institute</a> in Germany, 
-        where I’m immersed in transforming raw alphanumeric and geospatial data into harmonized, structured datasets for scientific research.
-      </p>
-
-      <p>
-        I’m passionate about applying cutting-edge geospatial techniques to address global challenges like climate change and sustainable resource management.
-      </p>
-      <ul class="about-info">
-        <li>
-          <i class='bx bx-current-location'></i> <strong>Based in:</strong> Germany
-        </li>
-        <li>
-          <i class='bx bxs-map-pin'></i> <strong>From:</strong> Botswana
-        </li>
-        <li>
-          <i class='bx bxl-creative-commons'></i>  <strong>Languages:</strong>German, English, Tswana, Zulu
-        </li>
-      </ul>      
-    </div>
-
-      <div class="header-title">
-        <h2>Soft Skills</h2>
-        <hr class="line-break"/>
-      </div>
-
-      <div class="skills-main">
-      <div class="skills-bar">
-         <img src="../assets/soft-skills.png" alt="skills-img" />
-      </div>
-      <!-- Skills Contents -->
-      <div class="contents">
-        <!-- Skill 01 : Comms -->
-         <div class="skills">
-          <div class="details communication">
-            <span>Communication</span>
-            <span>90%</span>
-          </div>
-          <div class="bar">
-            <div id="comms-bar"></div>
-          </div>
-         </div>
-        <!-- Skill 02 : Team Work -->
-        <div class="skills">
-          <div class="details team">
-            <span>Team Work</span>
-            <span>90%</span>
-          </div>
-          <div class="bar">
-            <div id="team-bar"></div>
-          </div>
+    <main id="main">
+      <section class="page-hero">
+        <canvas class="contour" data-contour data-seed="7" aria-hidden="true"></canvas>
+        <div class="wrap">
+          <p class="crumbs label" data-reveal><a href="../index.html">Home</a><span aria-hidden="true">/</span><span>About</span></p>
+          <h1 class="display" data-reveal style="--i:1">Data scientist, geospatial developer, environmental practitioner and <strong>archaeologist</strong>.</h1>
         </div>
-        <!-- Skill 03 : Critical Thinking -->
-        <div class="skills">
-          <div class="details critical">
-            <span>Critical Thinking</span>
-            <span>87%</span>
-          </div>
-          <div class="bar">
-            <div id="critical-bar"></div>
-          </div>
-        </div>
-       <!-- Skill 04 : Problem Solving -->
-        <div class="skills">
-          <div class="details solving">
-            <span>Problem Solving</span>
-            <span>85%</span>
-          </div>
-          <div class="bar">
-            <div id="solving-bar"></div>
-          </div>
-        </div>
-        <!-- Skill 05 : Adaptability -->
-        <div class="skills">
-          <div class="details adaptability">
-            <span>Adaptability</span>
-            <span>82%</span>
-          </div>
-          <div class="bar">
-            <div id="adaptability-bar"></div>
-          </div>
-        </div>
-    <!-- Skill 06 : Attention to Details-->
-    <div class="skills">
-      <div class="details attention">
-        <span>Attention to Details</span>
-        <span>79%</span>
-      </div>
-      <div class="bar">
-        <div id="attention-bar"></div>
-      </div>
-      </div>
-    </div>
-  </div>
-    <!-- <a href="../index.html" class="btn">Back to Home</a> -->
+      </section>
 
+      <section class="section" style="border-top:0; padding-top: clamp(16px, 3vw, 40px)">
+        <div class="wrap about-grid">
+          <div>
+            <div class="prose" data-reveal>
+              <p class="lede" style="color:var(--ink)">My name is Boineelo, which means Dedication. I hold an M.Sc. in Geoinformatics and a double major BA in Environmental Sciences and Archaeology. A unique mix, I know!</p>
+              <p>I’m a dedicated geospatial developer and a certified Environmental Practitioner with the <a class="link" href="https://eapb.org.bw" target="_blank" rel="noopener">Botswana Environmental Assessment Practitioners Board (EAPB)</a>, as well as a professional archaeologist registered with the Botswana National Museum.</p>
+              <p>Currently, I work as a Data Scientist at the <a class="link" href="https://www.thuenen.de/en/institutes/rural-studies/staff/technical-staff/moyo-boineelo-m-sc" target="_blank" rel="noopener">Thünen Institute</a> in Germany, where I build the data pipelines behind scientific research: acquiring raw alphanumeric and geospatial data, then cleaning, harmonising and transforming it and importing it into the database as structured datasets.</p>
+              <p>My focus is on building data solutions. Python and SQL are my main working languages, and alongside the geospatial work I bring broad technical knowledge: data engineering and ETL, database management and scaling, machine learning and AI concepts including the Model Context Protocol (MCP), and data structures and algorithms.</p>
+              <p>I bring a holistic perspective to environmental management studies such as land use and land cover (LULC) studies, climate change analysis, risk and mitigation assessments, agriculture, biodiversity, drought and hazard analysis, GIS web development and solving complex environmental challenges.</p>
+              <p>I’m passionate about applying cutting-edge geospatial techniques to address global challenges like climate change and sustainable resource management.</p>
+            </div>
 
-  
-</body>
+            <dl class="deflist block-gap" data-reveal>
+              <div><dt class="label">Based in</dt><dd>Germany</dd></div>
+              <div><dt class="label">From</dt><dd>Botswana</dd></div>
+              <div><dt class="label">Currently</dt><dd>Data Scientist, Thünen Institute</dd></div>
+              <div><dt class="label">Experience</dt><dd>5+ years</dd></div>
+              <div><dt class="label">Languages</dt><dd>German, English, Tswana, Zulu</dd></div>
+              <div><dt class="label">Working languages</dt><dd>Python, SQL, R</dd></div>
+            </dl>
+          </div>
+
+          <figure class="plate" data-reveal style="--i:1">
+            <div class="plate__frame">
+              <img src="../assets/bm.webp" alt="Portrait of Boineelo Moyo, spatial data scientist" width="1500" height="1001">
+            </div>
+            <figcaption>
+              <span class="label">Boineelo means “dedication”</span>
+              <span class="label num">Fig. 01</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap sheet">
+          <div class="sheet__aside" data-reveal>
+            <h2 class="label">Credentials</h2>
+            <p>Professional registrations alongside the academic record.</p>
+          </div>
+          <ul class="creds">
+            <li data-reveal><strong>Certified Environmental Practitioner</strong><span>Botswana Environmental Assessment Practitioners Board (EAPB)</span></li>
+            <li data-reveal><strong>Registered professional archaeologist</strong><span>Botswana National Museum</span></li>
+            <li data-reveal><strong>M.Sc. in Geoinformatics</strong><span>Stuttgart University of Applied Sciences, 2020 – 2022</span></li>
+            <li data-reveal><strong>Postgraduate Diploma in Education</strong><span>University of Botswana, 2015 – 2016</span></li>
+            <li data-reveal><strong>BA in Environmental Sciences and Archaeology</strong><span>University of Botswana, 2011 – 2015</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap sheet">
+          <div class="sheet__aside" data-reveal>
+            <h2 class="label">Soft skills</h2>
+            <p>How I work with people and problems.</p>
+          </div>
+          <ul class="taglist" data-reveal>
+            <li class="chip">Communication</li><li class="chip">Team work</li><li class="chip">Critical thinking</li><li class="chip">Problem solving</li><li class="chip">Adaptability</li><li class="chip">Attention to detail</li><li class="chip">Leadership</li><li class="chip">Organisation</li><li class="chip">Creativity</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="wrap">
+        <nav class="pager" aria-label="Continue">
+          <a href="all_project.html"><span class="label">Next</span><strong>See my work</strong></a>
+          <a href="../index.html#contact"><span class="label">Or</span><strong>Get in touch</strong></a>
+        </nav>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap site-footer__inner">
+        <p>© <span data-year>2026</span> Boineelo Moyo. All rights reserved.</p>
+        <a href="#main">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <script src="../js/site.js"></script>
+  </body>
 </html>

@@ -1,654 +1,574 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-root="">
   <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Boineelo</title>
-    <!-- boxicons -->
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <!-- Custom CSS -->
-     <link rel="stylesheet" href="./css/animate.css">
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="./css/global.css">
+    <title>Boineelo Moyo | Spatial Data Scientist, GIS and Data Pipelines</title>
+    <meta name="description" content="Spatial data scientist in Germany building data solutions: ETL pipelines, PostgreSQL and Python, remote sensing, GIS, machine learning and cartography.">
+    <meta name="author" content="Boineelo Moyo">
+    <link rel="canonical" href="https://boineelomoyo.github.io/Portfolio/">
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="Boineelo Moyo">
+    <meta property="og:title" content="Boineelo Moyo | Spatial Data Scientist, GIS and Data Pipelines">
+    <meta property="og:description" content="Spatial data scientist in Germany building data solutions: ETL pipelines, PostgreSQL and Python, remote sensing, GIS, machine learning and cartography.">
+    <meta property="og:url" content="https://boineelomoyo.github.io/Portfolio/">
+    <meta property="og:image" content="https://boineelomoyo.github.io/Portfolio/assets/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="801">
+    <meta property="og:image:alt" content="Portrait of Boineelo Moyo">
+    <meta property="profile:first_name" content="Boineelo">
+    <meta property="profile:last_name" content="Moyo">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:creator" content="@BoineeloMoyo">
+    <meta name="twitter:title" content="Boineelo Moyo | Spatial Data Scientist, GIS and Data Pipelines">
+    <meta name="twitter:description" content="Spatial data scientist in Germany building data solutions: ETL pipelines, PostgreSQL and Python, remote sensing, GIS, machine learning and cartography.">
+    <meta name="twitter:image" content="https://boineelomoyo.github.io/Portfolio/assets/og-image.jpg">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://boineelomoyo.github.io/Portfolio/#person",
+      "name": "Boineelo Moyo",
+      "url": "https://boineelomoyo.github.io/Portfolio/",
+      "image": "https://boineelomoyo.github.io/Portfolio/assets/og-image.jpg",
+      "jobTitle": "Data Scientist",
+      "description": "Spatial data scientist building data solutions: ETL pipelines, databases, remote sensing, GIS, machine learning and cartography.",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Thünen Institute",
+        "url": "https://www.thuenen.de/en/"
+      },
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Stuttgart University of Applied Sciences"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Botswana"
+        }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "DE"
+      },
+      "nationality": {
+        "@type": "Country",
+        "name": "Botswana"
+      },
+      "knowsLanguage": [
+        "German",
+        "English",
+        "Tswana",
+        "Zulu"
+      ],
+      "knowsAbout": [
+        "Spatial data science",
+        "Geospatial analysis",
+        "Remote sensing",
+        "Earth observation",
+        "GIS",
+        "Data engineering",
+        "ETL pipelines",
+        "Data harmonisation",
+        "Database management",
+        "PostgreSQL",
+        "SQL",
+        "Python",
+        "R",
+        "JavaScript",
+        "Google Earth Engine",
+        "QGIS",
+        "ArcGIS Pro",
+        "Machine learning",
+        "Artificial intelligence",
+        "Model Context Protocol",
+        "Data structures and algorithms",
+        "Data visualisation",
+        "Dashboards",
+        "Cartography",
+        "Land use and land cover",
+        "Climate change analysis"
+      ],
+      "sameAs": [
+        "https://github.com/BoineeloMoyo",
+        "https://www.linkedin.com/in/boineelo/",
+        "https://x.com/BoineeloMoyo",
+        "https://www.xing.com/profile/Boineelo_Moyo/web_profiles"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://boineelomoyo.github.io/Portfolio/#website",
+      "url": "https://boineelomoyo.github.io/Portfolio/",
+      "name": "Boineelo Moyo — Spatial Data Scientist",
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://boineelomoyo.github.io/Portfolio/#person"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "url": "https://boineelomoyo.github.io/Portfolio/",
+      "mainEntity": {
+        "@id": "https://boineelomoyo.github.io/Portfolio/#person"
+      }
+    }
+  ]
+}
+    </script>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26' fill='none' stroke='%23a4683c' stroke-width='1.6'%3E%3Cellipse cx='13' cy='13' rx='10.5' ry='8.6' transform='rotate(-20 13 13)'/%3E%3Cellipse cx='12.2' cy='13.4' rx='6.3' ry='4.9' transform='rotate(-20 12.2 13.4)'/%3E%3Cellipse cx='11.6' cy='13.8' rx='2.4' ry='1.7' transform='rotate(-20 11.6 13.8)'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wdth,wght@75..100,300..800&display=swap" rel="stylesheet">
+    <script>
+      (function (d) {
+        var t = null;
+        try { t = localStorage.getItem("theme"); } catch (e) {}
+        if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        d.dataset.theme = t;
+        d.classList.add("js");
+        if (!("CSSViewTransitionRule" in window)) d.classList.add("no-vt");
+      })(document.documentElement);
+    </script>
+    <link rel="stylesheet" href="css/site.css">
   </head>
 
   <body>
-    
-      <header class="active">
-        <a href="#" class="logo">Boineelo.</a>
-        <i class='bx bx-menu' id="menu-icon"></i>
-        
-        <nav class="navbar">
-          <a href="#home" class="active">Home</a>
-          <a href="#proficiency">Proficiency</a>
-          <a href="#portfolio">Projects</a>
-          <a href="#resume">Resume</a>
-          <a href="#contact">Contact</a>
-        </nav> 
-      </header>
+    <a class="skip" href="#main">Skip to content</a>
 
-    <div class="bars-animation">
-      <div class="bar" style="--i:6;"></div>
-      <div class="bar" style="--i:5;"></div>
-      <div class="bar" style="--i:4;"></div>
-      <div class="bar" style="--i:3;"></div>
-      <div class="bar" style="--i:2;"></div>
-      <div class="bar" style="--i:1;"></div>
-    </div>
+    <header class="site-header">
+      <div class="wrap site-header__inner">
+        <a class="brand" href="index.html" aria-label="Boineelo Moyo, home">
+          <svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+            <ellipse cx="13" cy="13" rx="10.5" ry="8.6" transform="rotate(-20 13 13)"/>
+            <ellipse cx="12.2" cy="13.4" rx="6.3" ry="4.9" transform="rotate(-20 12.2 13.4)"/>
+            <ellipse cx="11.6" cy="13.8" rx="2.4" ry="1.7" transform="rotate(-20 11.6 13.8)"/>
+          </svg>
+          <span>Boineelo Moyo</span>
+        </a>
 
-    <!-- Designing the Home section -->
-    <section class="home" id="home">
-      <div class="home-info">
-        <h3>Hello, I'm</h3>
-        <h1>Boineelo Moyo</h1>
-        <h2>I'm a
-          <span style="--i:4;" data-text="Geospatial Analyst">Geospatial Analyst</span> 
-          <span style="--i:3;" data-text="Data Scientist">Data Scientist</span>
-          <span style="--i:2;" data-text="Environmentalist">Environmentalist</span>
-          <span style="--i:1;" data-text="GIS Web Developer">GIS Web Developer</span>
-        </h2>
-        <p>Spatial Data Scientist passionate about using modern remote sensing and advanced geo-techniques in solving current global issues. 
-          I have a growing passion for data analytics, visualisation, dashboard development, cloud computing and web development.</p>
+        <nav class="nav" id="nav" aria-label="Primary">
+          <a class="nav__link" href="pages/all_project.html">Work</a>
+          <a class="nav__link" href="#expertise" data-section="expertise">Expertise</a>
+          <a class="nav__link" href="#experience" data-section="experience">Experience</a>
+          <a class="nav__link" href="pages/about.html">About</a>
+          <a class="nav__link" href="#contact" data-section="contact">Contact</a>
+        </nav>
 
-            <div class="social-media">
-              <a href="https://github.com/BoineeloMoyo" target="_blank"><i class='bx bxl-github'></i></a>
-              <a href="https://www.linkedin.com/in/boineelo/" target="_blank"><i class='bx bxl-linkedin' ></i></a>
-              <a href="https://x.com/BoineeloMoyo" target="_blank"><i class='bx bxl-twitter' ></i></a>
-              <a href="https://www.xing.com/profile/Boineelo_Moyo/web_profiles" target="_blank"><i class='bx bxl-xing' ></i></a>
-            </div>
-            <a href="pages/about.html" class="btn">Read More</a>
+        <div class="header-tools">
+          <button type="button" class="icon-btn theme-toggle" aria-label="Switch theme">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+              <mask id="moon-mask"><rect width="24" height="24" fill="#fff"/><circle class="moon-mask" cx="17" cy="7" r="6" fill="#000"/></mask>
+              <circle class="sun-disc" cx="12" cy="12" r="5" fill="currentColor" stroke="none" mask="url(#moon-mask)"/>
+              <g class="sun-rays"><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g>
+            </svg>
+          </button>
+          <button type="button" class="icon-btn menu-btn" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+            <span></span><span></span>
+          </button>
+        </div>
       </div>
+      <span class="progress" aria-hidden="true"></span>
+    </header>
 
-        <div class="home-img">
-          <div class="img-box">
-            <div class="img-item">
-              <img src="./assets/bm.png" alt="">
+    <main id="main">
+      <!-- Hero -->
+      <section class="hero" id="home">
+        <canvas class="contour" data-contour aria-hidden="true"></canvas>
+
+        <div class="wrap hero__body">
+          <div>
+            <p class="hero__eyebrow label" data-reveal>
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Boineelo Moyo</span>
+              <span aria-hidden="true">/</span>
+              <span>Data Scientist at the Thünen Institute, Germany</span>
+            </p>
+
+            <h1 class="display" data-reveal style="--i:1">
+              Spatial data scientist building <strong>data solutions</strong> for climate, land and cities.
+            </h1>
+
+            <p class="lede" data-reveal style="--i:2">
+              I work across the full data lifecycle: pipelines that acquire, clean, harmonise and load geospatial
+              and statistical data, and the remote sensing, machine learning and visualisation that turn it into
+              answers.
+            </p>
+
+            <ul class="hero__roles" data-reveal style="--i:3" aria-label="Focus areas">
+              <li class="chip">Data Science</li>
+              <li class="chip">Geospatial Analysis</li>
+              <li class="chip">Data Engineering and ETL</li>
+              <li class="chip">GIS Web Development</li>
+              <li class="chip">Environmental Science</li>
+            </ul>
+
+            <div class="hero__cta" data-reveal style="--i:4">
+              <a class="btn" href="pages/all_project.html">
+                View my work
+                <svg class="arrow arrow--right" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 11 11 3M4.5 3H11v6.5"/></svg>
+              </a>
+              <a class="btn btn--ghost" href="#contact">Get in touch</a>
             </div>
           </div>
-        </div>
-    </section>
- 
-    <!-- Consolidated Proficiency Section Design -->
-     <section class="proficiency" id="proficiency">
-      <h2 class="heading"> What <span>I Do</span></h2>
 
-      <div class="proficiency-container">
-        <div class="proficiency-box">
-          <i class='bx bx-code-alt'></i>
-          <h3>GIS Web Development</h3>
-          <p>I design and develop user-friendly geospatial interfaces and web applications that streamline data automation, 
-            making complex spatial information accessible through interactive platforms</p>
-        </div>
-
-          <div class="proficiency-box">
-            <i class='bx bx-map-alt' ></i>
-            <h3>Geospatial Analysis</h3>
-            <p>Using advanced geotechnologies, I conduct comprehensive spatial analyses to address 
-              environmental and societal challenges, leveraging robust methodologies for accurate, actionable insights</p>
-        </div>
-
-          <div class="proficiency-box">
-            <i class='bx bx-line-chart' ></i>
-            <h3>Data Analysis</h3>
-            <p>I specialize in data mining, harmonization, wrangling, and 
-              visualization. Proficient in creating dashboards and interactive visualizations that turn 
-              complex data into intuitive stories.</p>
-        </div>
-
-          <div class="proficiency-box">
-            <i class='bx bx-dna' ></i>
-            <h3>Machine Learning</h3>
-            <p>I apply machine learning and deep learning techniques to tackle diverse spatial analysis 
-              tasks, enhancing predictive modeling and pattern recognition across various geospatial datasets.</p>
-          </div>
-
-            <div class="proficiency-box">
-              <i class='bx bx-map' ></i>
-              <h3>Cartography</h3>
-              <p>I craft visually compelling maps that communicate environmental narratives, combining 
-                technical accuracy and clarity of purpose with aesthetic design to vividly illustrate spatial stories.</p>
+          <figure class="plate" data-reveal style="--i:2">
+            <div class="plate__frame">
+              <img src="assets/bm.webp" alt="Portrait of Boineelo Moyo, spatial data scientist" width="1500" height="1001" fetchpriority="high">
             </div>
+            <figcaption>
+              <span class="label">Boineelo means “dedication”</span>
+              <span class="label num">Fig. 01</span>
+            </figcaption>
+          </figure>
+        </div>
 
-            <div class="proficiency-box">
-              <i class='bx bx-edit' ></i>
-              <h3>Scientific Research</h3>
-              <p>I design and execute studies that address pressing environmental and spatial challenges, applying rigorous methodologies
-                to deliver valuable insights and contribute to scientific knowledge.</p>
+        <div class="wrap">
+          <dl class="facts" data-reveal style="--i:5">
+            <div class="fact">
+              <dt class="fact__value num">Since 2017</dt>
+              <dd class="fact__label">Environmental consulting, GIS, Earth observation and data science</dd>
             </div>
-         </div>
-      </div>
-    </section>
-
-     <!-- Portfolio Design section -->
-      <section class="portfolio" id="portfolio">
-          <h2 class="heading">My <span>Projects</span></h2>
-
-        <div class="portfolio-container">
-          <div class="portfolio-box">
-            <img src="assets/lulc.png" alt="">
-            <div class="portfolio-layer">
-              <h4>Climate Change Impacts</h4>
-              <p>Spatio-Temporal Assessment of LULC change on Land Surface Temperature in Gaborone.</p>
-              <a href="https://storymaps.com/stories/8f482da3617043c7ba24aa54ee844b42"><i class='bx bx-link-external'></i></a>
+            <div class="fact">
+              <dt class="fact__value num" data-count="publications">4</dt>
+              <dd class="fact__label">Publications with Springer, Elsevier, MDPI and UNFCCC</dd>
             </div>
-          </div>
-        
-        <div class="portfolio-box">
-          <img src="assets/hailstorm.png" alt="">
-          <div class="portfolio-layer">
-            <h4>Hailstorm Assessment</h4>
-            <p>Assessing and monitoring the impacts of a hailstorm on crops in Assiniboia, Canada.</p>
-            <a href="https://storymaps.com/stories/35aa56593a754a77899364fe622da5f4"><i class='bx bx-link-external'></i></a>
-          </div>
+            <div class="fact">
+              <dt class="fact__value num" data-count="projects">11</dt>
+              <dd class="fact__label">Projects across geospatial analysis, data science and cartography</dd>
+            </div>
+            <div class="fact">
+              <dt class="fact__value num">4</dt>
+              <dd class="fact__label">Languages: German, English, Tswana and Zulu</dd>
+            </div>
+          </dl>
         </div>
-
-        <div class="portfolio-box">
-          <img src="assets/greens.png" alt="">
-          <div class="portfolio-layer">
-            <h4>Green Spaces Assessment</h4>
-            <p>Quantification of green spaces as a measure of happiness index in Kircheim, Stuttgart.</p>
-            <a href="https://www.academia.edu/85382251/GSS_Free_Spaces_Final_Report_Moyo_Nega_Banaditsch_Kalender"><i class='bx bx-link-external'></i></a>
-          </div>
-        </div>
-
-        <div class="portfolio-box">
-          <img src="assets/soils.png" alt="">
-          <div class="portfolio-layer">
-            <h4>Soil Erosion</h4>
-            <p>Implimenting the Universal Soil Loss Equation (USLE) to model soil loss though erosion in
-              the Cibodas Biosphere Reserve in West-Java, Indonesia .</p>
-            <a href="pages/soil_prj.html"><i class='bx bx-link-external'></i></a>
-          </div>
-        </div> 
-
-        <div class="portfolio-box">
-          <img src="assets/app.png" alt="">
-          <div class="portfolio-layer">
-            <h4>Monitoring App</h4>
-            <p>A web based application that monitors the LULC dynamics of Gaborone and their impact of Land Surfave Temperature .</p>
-            <a href="https://boineelo-moyo.users.earthengine.app/view/gaboronelulclstanalysis"><i class='bx bx-link-external'></i></a>
-          </div>
-        </div>
-
-        <div class="portfolio-box">
-          <img src="assets/mapping.png" alt="">
-          <div class="portfolio-layer">
-            <h4>Map Production</h4>
-            <p>Collection of my 2023 30DayMapChallenge highlighting cartographic techniques and design.</p>
-            <a href="https://github.com/BoineeloMoyo/30DayMapChallenge_2023"><i class='bx bx-link-external'></i></a>
-          </div>
-        </div>
-        
-      </div>
-      <!-- Centered button container -->
-    <div class="btn-container">
-      <a href="./pages/all_project.html" class="btn">See More Projects</a>
-    </div>
       </section>
 
-      <!-- New design for Resume section -->
-      <section class="resume" id="resume">
-        <div class="resume-container">
-            <div class="resume-box">
-                <h2>My Resume</h2>
-                <p class="desc">A multi-disciplinary with expertise in Geoinformatics, Environmental Science, 
-                  and Archaeology.</p>
-                <button class="resume-btn active">Experience</button>
-                <button class="resume-btn">Education</button>
-                <button class="resume-btn">Skills</button>
-                <button class="resume-btn">About Me</button>
-            </div>
+      <!-- Expertise -->
+      <section class="section" id="expertise">
+        <div class="wrap sheet">
+          <div class="sheet__aside" data-reveal>
+            <h2 class="label">Expertise</h2>
+            <p>What I do, from raw data and the first satellite scene to the finished map.</p>
+          </div>
 
-            <div class="resume-box">
-              <div class="resume-detail experience active">
-                  <h2 class="heading">My <span>Experience</span></h2>
-                  <p class="desc">Vast experience in applying modern, cutting-edge geospatial techniques to 
-                    to solving complex environmental challenges.</p>
-                  <div class="resume-list">
+          <div>
+            <p class="title section-head" data-reveal>I work across the whole <strong>data and geospatial pipeline</strong>.</p>
 
-                      <div class="resume-item">
-                          <p class="year"><i class='bx bxs-calendar'></i>2023 - Present</p>
-                          <h3>Data Scientist</h3>
-                          <p class="company">Thuenen-Institute  - Braunschweig, Germany.</p>
-                          <p>Data mining, wrangling, homogenization, analysis and visualisation, optimizing the extraction and 
-                            transformation of complex ecological and biodiversity geo and statistical datasets.</p>
-                      </div>
-
-                      <div class="resume-item">
-                        <p class="year"><i class='bx bxs-calendar'></i>2022 - 2023</p>
-                        <h3>Junior EO & ML Expert</h3>
-                        <p class="company">GAF AG  - Munich, Germany.</p>
-                        <p>Calibration, implementation and quality control of machine learning models for Earth observation-based land cover 
-                          classification, achieving highly accurate, context-specific products.</p>
-                      </div>
-
-                      <div class="resume-item">
-                        <p class="year"><i class='bx bxs-calendar'></i>2019 - 2021</p>
-                        <h3>Lead GIS Specialist</h3>
-                        <p class="company">Environmental Management Consultancy - Gaborone, Botswana.</p>
-                        <p>Spatial analysis and mapping support, optimizing network design and location suitability 
-                          assessments for engineering and environmental applications. EIA, EMP and SEA report writting.</p>
-                      </div>
-
-                      <div class="resume-item">
-                        <p class="year"><i class='bx bxs-calendar'></i>2017 - 2019</p>
-                        <h3>Environmental Consultant</h3>
-                        <p class="company">Enviro-Solve Pty Ltd.  - Gaborone, Botswana.</p>
-                        <p>Supported sustainable development planning through R&D research, data analysis, interpretation in 
-                        local, regional and national environmental projects. Thematic map production.</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div class="resume-detail education">
-                    <h2 class="heading">My <span>Education</span></h2>
-                    <p class="desc">i hold an M.Sc. in Geoinformatics and Photogrammetry, complemented by a strong academic foundation in 
-                      Environmental Sciences and Archaeology, fostering an interdisciplinary approach to spatial analysis and environmental research.</p>
-                    <div class="resume-list">
-                        <div class="resume-item">
-                            <p class="year"><i class='bx bxs-calendar'></i>2020 - 2022</p>
-                            <h3>M.Sc. in Geoinformatics</h3>
-                            <p class="company">Stuttgart University of Applied Sciences - Germany</p>
-                            <p>Advanced remote sensing, GIS, programming, geodesy, database management, geostatistics and surface modelling techniques. 
-                              Scientific writting and research and web development.</p>
-                        </div>
-                        <div class="resume-item">
-                            <p class="year"><i class='bx bxs-calendar'></i>2015 - 2016</p>
-                            <h3>Postgraduate Diploma in Education</h3>
-                            <p class="company">Univeristy of Botswana - Botswana</p>
-                            <p>Planning & producing instructional materials, curriculumn design, monitoring and evaluation, 
-                              managing educational resources, psychology of learning, practice of geography teaching and policy analysis.</p>
-                        </div>
-                        <div class="resume-item">
-                            <p class="year"><i class='bx bxs-calendar'></i>2011 - 2015</p>
-                            <h3>BA in Environmental Sciences and Archaeology</h3>
-                            <p class="company">University of Botswana - Botswana</p>
-                            <p>Environmental hazards and disaster assessment, sustainability, conservation, statistics, physical gepgraphy, GIS, 
-                              cartography, advanced archaeological theories and techniques, research methods.</p>
-                        </div>
-
-                        <div class="resume-item">
-                           <p class="year"><i class='bx bxs-calendar'></i>2007 - 2010</p>
-                            <h3>High School</h3>
-                            <p class="company">Madlambudzi High School - Zimbabwe</p>
-                            <p>foundational knowledge in geography, history, environmental sciences, intergrated sciences, critical thinking
-                              analytical skills. Student leader promoting environmental and sustainability awareness</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="resume-detail skills">
-                  <h2 class="heading">My <span>Skills</span></h2>
-                  <p class="desc">Skilled in various programming languages and software, including QGIS, ArcGIS Pro, and Blender, with expertise in 
-                    cloud computing platforms like Google Earth Engine and Google Colab. Adept at utilizing these tools to develop innovative 
-                    geospatial solutions and conduct advanced environmental analysis.</p>
-                  <div class="resume-list">
-                        <div class="resume-item">
-                          <h3>Technical Skills</h3>
-
-                          <div class="skill-bar">
-                            <div class="info">
-                              <p>QGIS</p>
-                              <p>91%</p>
-                            </div>
-                            <div class="bar">
-                              <span class="qgis"></span>
-                            </div>
-                          </div>
-
-                          <div class="skill-bar">
-                            <div class="info">
-                              <p>Google Earth Engine</p>
-                              <p>89%</p>
-                            </div>
-                            <div class="bar">
-                              <span class="gee"></span>
-                            </div>
-                          </div>
-
-                          <div class="skill-bar">
-                            <div class="info">
-                              <p>R</p>
-                              <p>85%</p>
-                            </div>
-                            <div class="bar">
-                              <span class="r"></span>
-                            </div>
-                          </div>
-
-                          <div class="skill-bar">
-                            <div class="info">
-                              <p>Python</p>
-                              <P>80%</P>
-                            </div>
-                            <div class="bar">
-                              <span class="python"></span>
-                            </div>
-                          </div>
-                          
-                        <div class="skill-bar">
-                          <div class="info">
-                            <p>JavaScript</p>
-                            <P>79%</P>
-                          </div>
-                          <div class="bar">
-                            <span class="javascript"></span>
-                          </div>
-                        </div>
-
-                        <div class="skill-bar">
-                          <div class="info">
-                            <p>Postgres-SQL</p>
-                            <P>78%</P>
-                          </div>
-                          <div class="bar">
-                            <span class="postgres-sql"></span>
-                          </div>
-                        </div>
-
-                        <div class="skill-bar">
-                          <div class="info">
-                            <p>HTML</p>
-                            <P>75%</P>
-                          </div>
-                          <div class="bar">
-                            <span class="html"></span>
-                          </div>
-                        </div>
-
-                        <div class="skill-bar">
-                          <div class="info">
-                            <p>CSS</p>
-                            <P>60%</P>
-                          </div>
-                          <div class="bar">
-                            <span class="css"></span>
-                          </div>
-                        </div>
-                      </div>
-
-                      <div class="skill-right">
-                        <h3>Professional Skills</h3>
-                        
-                        <div class="container">
-                          <!-- First Row -->
-                          <div class="circle" data-degree="93" data-color="#0ef">
-                              <h2 class="number">93<span>%</span></h2>
-                              <h4>Problem Solving</h4>
-                          </div>
-                          <div class="circle" data-degree="96" data-color="#fee800">
-                              <h2 class="number">96<span>%</span></h2>
-                              <h4>Communication</h4>
-                          </div>
-                          <div class="circle" data-degree="97" data-color="#04fc43">
-                              <h2 class="number">97<span>%</span></h2>
-                              <h4>Team Work</h4>
-                          </div>
-                  
-                          <!-- Second Row -->
-                          <div class="circle" data-degree="85" data-color="#1e90ff">
-                              <h2 class="number">85<span>%</span></h2>
-                              <h4>Leadership</h4>
-                          </div>
-                          <div class="circle" data-degree="92" data-color="#ffa500">
-                              <h2 class="number">92<span>%</span></h2>
-                              <h4>Organisation</h4>
-                          </div>
-                          <div class="circle" data-degree="88" data-color="#8a2be2">
-                              <h2 class="number">88<span>%</span></h2>
-                              <h4>Creativity</h4>
-                              </div>
-                          </div>
-                      </div>
-                  </div>
-              </div>
-
-              <div class="resume-detail about">
-                <h2 class="heading">About <span>Me</span></h2>
-                <p class="desc">I’m a dedicated geospatial developer and a certified Environmental Practitioner with the 
-                  Botswana Environmental Assessment Practitioners Board (EAPB) as well as a professional archaeologist 
-                  registered with the Botswana National Museum. I bring a holistic perspective in environmental management studies 
-                  such as land use and land cover (LULC) studies, climate change analysis, risk and mitigation assessments, agriculture, 
-                  biodiversity, drought and hazard analysis, GIS web development and solving complex environmental challenges..
-                </p>
-                <div class="resume-list">
-                    <div class="resume-item">
-                        <p>Name: <span>Boineelo Moyo</span></p>
-                    </div>
-                    <div class="resume-item">
-                        <p>Gender: <span>Female</span></p>
-                    </div>
-                    <div class="resume-item">
-                        <p>Resident: <span>Germany</span></p>
-                    </div>
-                    <div class="resume-item">
-                        <p>Nationality: <span>Motswana</span></p>
-                    </div>
-                    <div class="resume-item">
-                        <p>Experience: <span>5+ Years</span></p>
-                    </div>
-                    <div class="resume-item">
-                        <p>Languages: <span>German, English, Tswana, Zulu</span></p>
-                    </div>
-                </div>
-            </div>
+            <ul class="legend">
+              <li class="legend__item" data-reveal>
+                <svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5 11 5l8 3.5L26 5v16.5L19 25l-8-3.5L4 25V8.5ZM11 5v16.5M19 8.5V25"/></svg>
+                <h3>Geospatial Analysis</h3>
+                <p>Using advanced geotechnologies, I conduct comprehensive spatial analyses to address environmental and societal challenges, leveraging robust methodologies for accurate, actionable insights.</p>
+              </li>
+              <li class="legend__item" data-reveal style="--i:1">
+                <svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="10" width="7" height="10" rx="1.2"/><rect x="20" y="10" width="7" height="10" rx="1.2"/><path d="M10 15h10M17 12l3 3-3 3"/></svg>
+                <h3>Data Engineering</h3>
+                <p>I build data pipelines end to end, from data acquisition through cleaning, harmonisation and transformation to database import, so complex datasets arrive structured and ready for analysis.</p>
+              </li>
+              <li class="legend__item" data-reveal>
+                <svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v22h22M8.5 20.5l5-6 4 3.5 7-9.5"/><circle cx="24.5" cy="8.5" r="1.4"/></svg>
+                <h3>Data Analysis</h3>
+                <p>I specialise in data mining, harmonisation, wrangling and visualisation, and in creating dashboards and interactive visualisations that turn complex data into intuitive stories.</p>
+              </li>
+              <li class="legend__item" data-reveal style="--i:1">
+                <svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="15" cy="7.5" rx="9" ry="3.5"/><path d="M6 7.5v15c0 1.9 4 3.5 9 3.5s9-1.6 9-3.5v-15M6 15c0 1.9 4 3.5 9 3.5s9-1.6 9-3.5"/></svg>
+                <h3>Database Management</h3>
+                <p>I manage relational databases with PostgreSQL and SQL: loading, structuring and querying data, with scale and performance in mind as datasets grow.</p>
+              </li>
+              <li class="legend__item" data-reveal>
+                <svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="8" r="2.2"/><circle cx="6" cy="22" r="2.2"/><circle cx="15" cy="15" r="2.2"/><circle cx="24" cy="8" r="2.2"/><circle cx="24" cy="22" r="2.2"/><path d="m7.9 9.5 5.2 4M7.9 20.5l5.2-4M16.9 13.5l5.2-4M16.9 16.5l5.2 4"/></svg>
+                <h3>Machine Learning and AI</h3>
+                <p>I apply machine learning and deep learning techniques to diverse spatial analysis tasks, enhancing predictive modelling and pattern recognition, and I follow current AI concepts such as the Model Context Protocol (MCP).</p>
+              </li>
+              <li class="legend__item" data-reveal style="--i:1">
+                <svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="24" height="19" rx="2"/><path d="M3 10.5h24M12 15l-3 3 3 3M18 15l3 3-3 3"/></svg>
+                <h3>GIS Web Development</h3>
+                <p>I design and develop user-friendly geospatial interfaces and web applications that streamline data automation, making complex spatial information accessible through interactive platforms.</p>
+              </li>
+              <li class="legend__item" data-reveal>
+                <svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="15" cy="15" rx="12" ry="10" transform="rotate(-18 15 15)"/><ellipse cx="14" cy="15.5" rx="7.5" ry="6" transform="rotate(-18 14 15.5)"/><ellipse cx="13.2" cy="16" rx="3" ry="2.2" transform="rotate(-18 13.2 16)"/></svg>
+                <h3>Cartography</h3>
+                <p>I craft visually compelling maps that communicate environmental narratives, combining technical accuracy and clarity of purpose with aesthetic design.</p>
+              </li>
+              <li class="legend__item" data-reveal style="--i:1">
+                <svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3.5h10l5 5V26.5H8v-23ZM18 3.5v5h5M11.5 14h8M11.5 18h8M11.5 22h5"/></svg>
+                <h3>Scientific Research</h3>
+                <p>I design and execute studies that address pressing environmental and spatial challenges, applying rigorous methodologies to deliver valuable insights and contribute to scientific knowledge.</p>
+              </li>
+            </ul>
+          </div>
         </div>
-    </div>
-</section>
-      <!-- Designing a resume section -->
-       <!-- <section class="resume" id="resume">
-        <h2 class="heading">My <span>Resume</span></h2>
-         <div class="resume-container">
-           
-        <div class="resume-row">
-          <div class="resume-column">
-            <h2 class="title">Education<span class="animate" style="--i:1;"></span></h2>
+      </section>
 
-            <div class="resume-box">
-              <div class="resume-content">
-              <div class="content">
-                <div class="year"><i class='bx bxs-calendar'></i>2020 - 2022</div>
-                <h3>M.Sc. in Photogrammetry & Geoinformatics</h3>
-                <h4>Stuttgart University of Applied Sciences - Germany</h4>
-                <p>Advanced remote sensing, GIS, programming, geodesy, database management, geostatistics and surface modelling techniques. 
-                  Scientific writting and research and web development. </p>
-              </div>
-            </div>
-
-            <div class="resume-content">
-              <div class="content">
-                <div class="year"><i class='bx bxs-calendar'></i>2015 - 2016</div>
-                <h3>Postgraduate Diploma in Education</h3>
-                <h4>University of Botswana -  Botswana</h4>
-                <p>Planning & producing instructional materials, curriculumn design, monitoring and evaluation, 
-                  managing educational resources, psychology of learning, practice of geography teaching and policy analysis.</p>
-              </div>
-            </div>
-
-            <div class="resume-content">
-              <div class="content">
-                <div class="year"><i class='bx bxs-calendar'></i>2011 - 2015</div>
-                <h3>Bachelors in Environmental Sciences and Archaeology</h3>
-                <h4>University of Botswana - Botswana</h4>
-                <p>Environmental hazards and disaster assessment, sustainability, conservation, statistics, physical gepgraphy, GIS, 
-                  cartography, advanced archaeological theories and techniques, research methods.</p>
-              </div>
-            </div>
-
-            <div class="resume-content">
-              <div class="content">
-                <div class="year"><i class='bx bxs-calendar'></i>2007 - 2010</div>
-                <h3>High School</h3>
-                <h4>Madlambudzi High School - Zimbabwe</h4>
-                <p>foundational knowledge in geography, history, environmental sciences, intergrated sciences, critical thinking
-                  analytical skills. Student leader promoting environmental and sustainability awareness. 
-                </p>
-              </div>
-            </div>
-
-            <span class="animate" style="--i:2;"></span>
-           </div>
+      <!-- Selected work -->
+      <section class="section" id="work">
+        <div class="wrap sheet">
+          <div class="sheet__aside" data-reveal>
+            <h2 class="label">Selected work</h2>
+            <p>Story maps, live apps and case studies. Each card shows where the work is located and what it was built with.</p>
           </div>
 
-          <div class="resume-column">
-            <h2 class="title">Experience<span class="animate" style="--i:4;"></span></h2>
+          <div>
+            <div class="projects" data-projects="featured"></div>
+            <noscript><p>Project cards need JavaScript. <a class="link" href="pages/all_project.html">Open the work page</a>.</p></noscript>
 
-            <div class="resume-box">
-              <div class="resume-content">
-              <div class="content">
-                <div class="year"><i class='bx bxs-calendar'></i>2023 - present</div>
-                <h3>Data Scientist</h3>
-                <h4>Thünen Institute  - Braunschweig, Germany</h4>
-                <p>Data mining, wrangling, homogenization, analysis and visualisation, optimizing the extraction and 
-                  transformation of complex ecological and biodiversity geo and statistical datasets.</p>
-              </div>
+            <div class="more" data-reveal>
+              <a class="btn" href="pages/all_project.html">
+                See all <span data-count="projects">11</span> projects
+                <svg class="arrow arrow--right" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 11 11 3M4.5 3H11v6.5"/></svg>
+              </a>
+              <a class="link" href="pages/all_project.html#publications">Publications</a>
             </div>
-
-            <div class="resume-content">
-              <div class="content">
-                <div class="year"><i class='bx bxs-calendar'></i>2022 - 2023</div>
-                <h3>Junior EO & ML Expert</h3>
-                <h4> GAF AG  - Munich, Germany</h4>
-                <p>Calibration, implementation and quality control of machine learning models for Earth observation-based land cover 
-                  classification, achieving highly accurate, context-specific products.</p>
-              </div>
-            </div>
-
-            <div class="resume-content">
-              <div class="content">
-                <div class="year"><i class='bx bxs-calendar'></i>2019 - 2021</div>
-                <h3>Lead GIS Specialist</h3>
-                <h4>Environmental Management Consultancy  - Gaborone, Botswana</h4>
-                <p>Spatial analysis and mapping support, optimizing network design and location suitability 
-                  assessments for engineering and environmental applications. EIA, EMP and SEA report writting.</p>
-              </div>
-            </div>
-
-            <div class="resume-content">
-              <div class="content">
-                <div class="year"><i class='bx bxs-calendar'></i>2017 - 2019</div>
-                <h3>GIS Specialist & Environmental Consultant</h3>
-                <h4> Enviro-Solve Pty Ltd.  - Gaborone, Botswana</h4>
-                <p>Supported sustainable development planning through R&D research, data analysis, interpretation in 
-                  local, regional and national environmental projects. Thematic map production.</p>
-              </div>
-            </div>
-
-            <span class="animate" style="--i:5;"></span>
-           </div>
           </div>
-
-         </div>
         </div>
-       </section> -->
+      </section>
 
-      <!-- Designing a contact section -->
-       <section class="contact" id="contact">
-        <h2 class="heading">Contact <span>Me!</span></h2>
+      <!-- Experience -->
+      <section class="section" id="experience">
+        <div class="wrap sheet">
+          <div class="sheet__aside" data-reveal>
+            <h2 class="label">Experience</h2>
+            <p>A multidisciplinary background in geoinformatics, environmental science and archaeology.</p>
+          </div>
 
-        <form role="form" id="contactForm" class="contact-form" data-toggle="validator" class="shake">
-          <div class="form-group-outer">
-            <div class="form-group">
-              <div class="controls">
-                <input type="text" id="name" class="form-control" placeholder="Full Name" required data-error="Please enter your name">
-                <div class="help-block with-errors"></div>
+          <div>
+            <p class="title section-head" data-reveal>Applying modern geospatial techniques to <strong>complex environmental challenges</strong>.</p>
+
+            <h3 class="label subhead" data-reveal>Work</h3>
+            <ol class="timeline">
+              <li class="entry" data-reveal>
+                <p class="entry__when label num is-current">2023 – Present</p>
+                <div>
+                  <h3>Data Scientist</h3>
+                  <p class="entry__org">Thünen Institute · Braunschweig, Germany</p>
+                  <p class="entry__desc">Building end-to-end ETL pipelines for complex ecological and biodiversity geo and statistical datasets: data acquisition, cleaning, harmonisation, transformation and import into the database, followed by analysis and visualisation.</p>
+                </div>
+              </li>
+              <li class="entry" data-reveal>
+                <p class="entry__when label num">2022 – 2023</p>
+                <div>
+                  <h3>Junior EO &amp; ML Expert</h3>
+                  <p class="entry__org">GAF AG · Munich, Germany</p>
+                  <p class="entry__desc">Calibration, implementation and quality control of machine learning models for Earth observation-based land cover classification, achieving highly accurate, context-specific products.</p>
+                </div>
+              </li>
+              <li class="entry" data-reveal>
+                <p class="entry__when label num">2019 – 2021</p>
+                <div>
+                  <h3>Lead GIS Specialist</h3>
+                  <p class="entry__org">Environmental Management Consultancy · Gaborone, Botswana</p>
+                  <p class="entry__desc">Spatial analysis and mapping support, optimising network design and location suitability assessments for engineering and environmental applications. EIA, EMP and SEA report writing.</p>
+                </div>
+              </li>
+              <li class="entry" data-reveal>
+                <p class="entry__when label num">2017 – 2019</p>
+                <div>
+                  <h3>Environmental Consultant</h3>
+                  <p class="entry__org">Enviro-Solve Pty Ltd. · Gaborone, Botswana</p>
+                  <p class="entry__desc">Supported sustainable development planning through R&amp;D research, data analysis and interpretation in local, regional and national environmental projects. Thematic map production.</p>
+                </div>
+              </li>
+            </ol>
+
+            <h3 class="label subhead" data-reveal>Education</h3>
+            <ol class="timeline">
+              <li class="entry" data-reveal>
+                <p class="entry__when label num">2020 – 2022</p>
+                <div>
+                  <h3>M.Sc. in Geoinformatics</h3>
+                  <p class="entry__org">Stuttgart University of Applied Sciences · Germany</p>
+                  <p class="entry__desc">Advanced remote sensing, GIS, programming, geodesy, database management, geostatistics and surface modelling techniques. Scientific writing, research and web development.</p>
+                </div>
+              </li>
+              <li class="entry" data-reveal>
+                <p class="entry__when label num">2015 – 2016</p>
+                <div>
+                  <h3>Postgraduate Diploma in Education</h3>
+                  <p class="entry__org">University of Botswana · Botswana</p>
+                  <p class="entry__desc">Planning and producing instructional materials, curriculum design, monitoring and evaluation, managing educational resources, psychology of learning, practice of geography teaching and policy analysis.</p>
+                </div>
+              </li>
+              <li class="entry" data-reveal>
+                <p class="entry__when label num">2011 – 2015</p>
+                <div>
+                  <h3>BA in Environmental Sciences and Archaeology</h3>
+                  <p class="entry__org">University of Botswana · Botswana</p>
+                  <p class="entry__desc">Environmental hazards and disaster assessment, sustainability, conservation, statistics, physical geography, GIS, cartography, advanced archaeological theories and techniques, research methods.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- Toolkit -->
+      <section class="section" id="toolkit">
+        <div class="wrap sheet">
+          <div class="sheet__aside" data-reveal>
+            <h2 class="label">Toolkit</h2>
+            <p>Languages, software and platforms I use to build data and geospatial solutions.</p>
+          </div>
+
+          <div>
+            <p class="title section-head" data-reveal><strong>Python and SQL</strong> first, with desktop GIS and cloud computing alongside.</p>
+
+            <h3 class="label subhead" data-reveal>Languages, strongest first</h3>
+            <ol class="rank">
+              <li class="rank__item" data-reveal>
+                <span class="label num">01</span>
+                <h4>Python</h4>
+                <p>Data pipelines, analysis and geospatial processing, with geopandas, arcpy and matplotlib.</p>
+              </li>
+              <li class="rank__item" data-reveal>
+                <span class="label num">02</span>
+                <h4>SQL and PostgreSQL</h4>
+                <p>Loading, structuring, querying and managing data in relational databases.</p>
+              </li>
+              <li class="rank__item" data-reveal>
+                <span class="label num">03</span>
+                <h4>R</h4>
+                <p>3D mapping, visualisation and dashboards, with rayshader, terra, sf and Quarto.</p>
+              </li>
+              <li class="rank__item" data-reveal>
+                <span class="label num">04</span>
+                <h4>JavaScript</h4>
+                <p>Google Earth Engine apps and web development.</p>
+              </li>
+              <li class="rank__item" data-reveal>
+                <span class="label num">05</span>
+                <h4>HTML and CSS</h4>
+                <p>Interfaces for web maps and dashboards.</p>
+              </li>
+            </ol>
+
+            <div class="groups block-gap">
+              <div data-reveal>
+                <h3 class="label">Data engineering</h3>
+                <ul class="taglist">
+                  <li class="chip">ETL pipelines</li><li class="chip">Data acquisition</li><li class="chip">Data cleaning</li><li class="chip">Harmonisation</li><li class="chip">Transformation</li><li class="chip">Database import</li>
+                </ul>
+              </div>
+              <div data-reveal style="--i:1">
+                <h3 class="label">Databases and scaling</h3>
+                <ul class="taglist">
+                  <li class="chip">PostgreSQL</li><li class="chip">SQL</li><li class="chip">Database management</li><li class="chip">Scaling</li>
+                </ul>
+              </div>
+              <div data-reveal>
+                <h3 class="label">GIS and remote sensing</h3>
+                <ul class="taglist">
+                  <li class="chip">QGIS</li><li class="chip">ArcGIS Pro</li><li class="chip">Google Earth Engine</li><li class="chip">Google Colab</li><li class="chip">Blender</li>
+                </ul>
+              </div>
+              <div data-reveal style="--i:1">
+                <h3 class="label">Libraries</h3>
+                <ul class="taglist">
+                  <li class="chip">geopandas</li><li class="chip">matplotlib</li><li class="chip">arcpy</li><li class="chip">rayshader</li><li class="chip">terra</li><li class="chip">sf</li><li class="chip">elevatr</li><li class="chip">Quarto</li>
+                </ul>
+              </div>
+              <div data-reveal>
+                <h3 class="label">AI and computer science</h3>
+                <ul class="taglist">
+                  <li class="chip">Machine learning</li><li class="chip">Deep learning</li><li class="chip">AI concepts</li><li class="chip">Model Context Protocol (MCP)</li><li class="chip">Data structures and algorithms</li>
+                </ul>
+              </div>
+              <div data-reveal style="--i:1">
+                <h3 class="label">Domains</h3>
+                <ul class="taglist">
+                  <li class="chip">Land use and land cover</li><li class="chip">Climate change analysis</li><li class="chip">Risk and mitigation</li><li class="chip">Agriculture</li><li class="chip">Biodiversity</li><li class="chip">Drought and hazard analysis</li>
+                </ul>
+              </div>
+              <div data-reveal>
+                <h3 class="label">Professional strengths</h3>
+                <ul class="taglist">
+                  <li class="chip">Problem solving</li><li class="chip">Communication</li><li class="chip">Team work</li><li class="chip">Leadership</li><li class="chip">Organisation</li><li class="chip">Creativity</li><li class="chip">Critical thinking</li><li class="chip">Adaptability</li><li class="chip">Attention to detail</li>
+                </ul>
               </div>
             </div>
-            <div class="form-group">
-              <div class="controls">
-                <input type="email" class="email form-control" id="email" placeholder="Email" required data-error="Please enter your email">
-                <div class="help-block with-errors"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Publications -->
+      <section class="section" id="publications">
+        <div class="wrap sheet">
+          <div class="sheet__aside" data-reveal>
+            <h2 class="label">Publications</h2>
+            <p>Peer-reviewed research and conference contributions.</p>
+          </div>
+          <ul class="pubs" data-publications></ul>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="section" id="contact">
+        <div class="wrap contact">
+          <div data-reveal>
+            <h2 class="label label--accent">Contact</h2>
+            <p class="title" style="margin-top:18px">Let’s work on something <strong>worth mapping</strong>.</p>
+            <p class="lede">Have a role, a project or a research idea in mind? Send me a message and I’ll get back to you.</p>
+
+            <ul class="socials">
+              <li><a href="https://github.com/BoineeloMoyo" target="_blank" rel="noopener">GitHub <span>BoineeloMoyo</span><svg class="arrow" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 11 11 3M4.5 3H11v6.5"/></svg></a></li>
+              <li><a href="https://www.linkedin.com/in/boineelo/" target="_blank" rel="noopener">LinkedIn <span>in/boineelo</span><svg class="arrow" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 11 11 3M4.5 3H11v6.5"/></svg></a></li>
+              <li><a href="https://x.com/BoineeloMoyo" target="_blank" rel="noopener">X <span>@BoineeloMoyo</span><svg class="arrow" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 11 11 3M4.5 3H11v6.5"/></svg></a></li>
+              <li><a href="https://www.xing.com/profile/Boineelo_Moyo/web_profiles" target="_blank" rel="noopener">Xing <span>Boineelo_Moyo</span><svg class="arrow" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 11 11 3M4.5 3H11v6.5"/></svg></a></li>
+            </ul>
+          </div>
+
+          <form class="form" id="contact-form" action="https://api.web3forms.com/submit" method="POST" data-reveal style="--i:1">
+            <input type="hidden" name="access_key" value="851278ff-c15f-449e-b16c-8e5249257dd5">
+            <input type="hidden" name="from_name" value="Portfolio contact form">
+            <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="form__row">
+              <div class="field">
+                <label class="label" for="name">Full name</label>
+                <input type="text" id="name" name="name" autocomplete="name" required>
+                <span class="field__error" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label class="label" for="email">Email</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+                <span class="field__error" aria-live="polite"></span>
               </div>
             </div>
-          </div>
-          <div class="form-group-outer">
-            <div class="form-group">
-              <div class="controls">
-                <input type="text" id="telephone" class="form-control" placeholder="Mobile Number (No spaces)" required data-error="Please enter your telephone number" pattern="^[0-9]*">
-                <div class="help-block with-errors"></div>
-              </div>
+            <div class="field">
+              <label class="label" for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" required>
+              <span class="field__error" aria-live="polite"></span>
             </div>
-            <div class="form-group">
-              <div class="controls">
-                <input type="text" id="subject" class="form-control" placeholder="Email Subject" required data-error="Please enter your email subject">
-                <div class="help-block with-errors"></div>
-              </div>
+            <div class="field">
+              <label class="label" for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+              <span class="field__error" aria-live="polite"></span>
             </div>
-          </div>
-          <div class="form-group">
-            <div class="controls">
-              <textarea id="message" rows="7" placeholder="Your Message" class="form-control" required data-error="Write your message"></textarea>
-              <div class="help-block with-errors"></div>
-            </div>  
-          </div>
 
-          <button type="submit" id="submit" class="btn btn-success"></i> Send Message</button>
-          <div id="msgSubmit" class="h3 text-center hidden"></div> 
-          <div class="clearfix"></div>   
+            <div class="form__foot">
+              <button type="submit" class="btn">
+                <span>Send message</span>
+                <svg class="arrow arrow--right" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 11 11 3M4.5 3H11v6.5"/></svg>
+              </button>
+              <p class="form__status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
 
-        </form>
+    <footer class="site-footer">
+      <div class="wrap site-footer__inner">
+        <p>© <span data-year>2026</span> Boineelo Moyo. All rights reserved.</p>
+        <a href="#home">Back to top ↑</a>
+      </div>
+    </footer>
 
-        <form action="https://api.web3forms.com/submit" method="POST" style="display: none;">
-          <div class="input-box">
-             <input type="hidden" name="access_key" value="30d2bb06-7951-4dce-b66e-1aea16bf06b8">
-            <input type="text" placeholder="Full Name">
-            <input type="email" placeholder="Email Address">
-          </div>
-          <div class="input-box">
-            <input type="number" placeholder="Mobile Number">
-            <input type="text" placeholder="Email Subject">
-          </div>
-          <textarea name="" id="" cols="30" rows="10" placeholder="Your Message"></textarea>
-          <input type="submit" value="Send Message" class="btn">
-        </form>
-       </section>
-
-       <!-- Designing the footer -->
-        <footer class="footer">
-          <div class="footer-text">
-            <p>Copyright &copy; Boineelo 2025 || All Rights Reserved.</p>
-          </div>
-
-          <div class="footer-iconTop">
-            <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
-          </div>
-        </footer>
-
-        <script>
-          document.addEventListener("DOMContentLoaded", function () {
-              let circles = document.querySelectorAll('.circle');
-              circles.forEach(function (progress) {
-                  let degree = 0;
-                  let targetDegree = parseInt(progress.getAttribute('data-degree'));
-                  let color = progress.getAttribute('data-color');
-                  let number = progress.querySelector('.number');
-  
-                  let interval = setInterval(function () {
-                      degree++;
-                      if (degree > targetDegree) {
-                          clearInterval(interval);
-                          return;
-                      }
-                      progress.style.background = `conic-gradient(${color} ${degree}%, #222 0%)`;
-                      number.innerHTML = degree + '<span>%</span>';
-                      number.style.color = color;
-                  }, 20); // Adjusted speed for better effect
-              });
-          });
-      </script>
-
-        <!-- Scroll reveal -->
-        <script src="https://unpkg.com/scrollreveal"></script>
-
-    <script src="script.js"></script>
-
-    <!-- contact form js  -->
-    <script src="./js_scripts/jquery-min.js"></script>
-    <script src="./js_scripts/form-validator.min.js"></script>
-    <script src="./js_scripts/contact-form-script.js"></script>
-
-</body>
-
-</html> 
-v  ++
+    <script src="js/projects-data.js"></script>
+    <script src="js/site.js"></script>
+  </body>
+</html>
