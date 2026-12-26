@@ -124,7 +124,7 @@ window.PORTFOLIO = {
       place: "Gaborone, Botswana",
       coords: "24.6°S 25.9°E",
       tools: ["Python", "Altair", "Vega-Lite", "Plotly", "D3"],
-      img: "assets/data-viz.svg",
+      img: "assets/data-viz.webp",
       href: "pages/data_viz.html",
       dest: "Gallery",
       featured: true
