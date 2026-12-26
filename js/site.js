@@ -769,14 +769,34 @@
       status.dataset.state = "";
       status.textContent = "";
 
-      fetch(form.action, {
-        method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify(payload)
-      })
-        .then(function (r) { return r.json(); })
-        .then(function (res) {
+      function check(r) {
+        return r.json().then(function (res) {
           if (!res.success) throw new Error(res.message || "Request failed");
+          return res;
+        });
+      }
+      // Google Apps Script web app (mails boimoyo@gmail.com from your own Google account).
+      // A urlencoded body keeps it a "simple" request, so no CORS preflight is needed.
+      function viaGoogle() {
+        var body = new URLSearchParams();
+        Object.keys(payload).forEach(function (k) {
+          if (k !== "access_key") body.append(k, payload[k]);
+        });
+        body.append("page", location.href);
+        return fetch(endpoint, { method: "POST", body: body }).then(check);
+      }
+      function viaWeb3Forms() {
+        return fetch(form.action, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify(payload)
+        }).then(check);
+      }
+      var endpoint = (form.dataset.endpoint || "").trim();
+      var send = endpoint ? viaGoogle().catch(viaWeb3Forms) : viaWeb3Forms();
+
+      send
+        .then(function () {
           form.reset();
           status.dataset.state = "ok";
           status.textContent = "Thank you — your message is on its way.";
@@ -878,6 +898,100 @@
     });
   }
 
+  /* ----------------------------------------------------------------- Gauges */
+  // Count each strength up from zero while its ring draws in.
+  function initGauges() {
+    var nums = $$("[data-count-to]");
+    if (!nums.length) return;
+    var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (still || !("IntersectionObserver" in window)) return;
+
+    function run(el, delay) {
+      var to = Number(el.dataset.countTo);
+      var t0 = null;
+      var dur = 1800;
+      el.textContent = "0";
+      setTimeout(function () {
+        requestAnimationFrame(function step(now) {
+          if (t0 === null) t0 = now;
+          var k = Math.min(1, (now - t0) / dur);
+          var e = k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+          el.textContent = String(Math.round(to * e));
+          if (k < 1) requestAnimationFrame(step);
+        });
+      }, delay);
+    }
+
+    var io = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (en) {
+          if (!en.isIntersecting) return;
+          io.unobserve(en.target);
+          var i = Number(getComputedStyle(en.target.closest(".gauge")).getPropertyValue("--i")) || 0;
+          run(en.target, 200 + i * 120);
+        });
+      },
+      { rootMargin: "0px 0px -6% 0px", threshold: 0.05 }
+    );
+    nums.forEach(function (el) {
+      el.textContent = "0";
+      io.observe(el);
+    });
+  }
+
+  /* -------------------------------------------------------------- Data viz */
+  // Live charts keep their authored pixel size inside the iframe and are scaled
+  // down to fit the frame, so hover and tooltips keep working at any width.
+  function initVizFrames() {
+    $$("[data-viz-frame]").forEach(function (frame) {
+      var scaler = $(".viz__scaler", frame);
+      var iframe = $("iframe", frame);
+      var w = Number(frame.dataset.w) || 1000;
+      var h = Number(frame.dataset.h) || 600;
+      // Responsive charts (e.g. Plotly) fill the frame at full resolution and are
+      // only scaled down below their minimum readable width.
+      var fluid = Number(frame.dataset.fluid) || 0;
+
+      function fit() {
+        var avail = scaler.clientWidth;
+        if (!avail) return;
+        if (fluid) w = Math.max(avail, fluid);
+        var k = Math.min(1, avail / w);
+        iframe.style.width = w + "px";
+        iframe.style.height = h + "px";
+        iframe.style.transform = "scale(" + k + ")";
+        scaler.style.height = Math.ceil(h * k) + "px";
+      }
+
+      // Once the chart has drawn, measure it so new charts need no hand-set size.
+      function measure() {
+        if (fluid) return;
+        try {
+          var doc = iframe.contentDocument;
+          var g = doc && doc.querySelector(".vega-embed svg, .vega-embed canvas, body > svg, #vis svg, #vis canvas, svg");
+          if (!g) return;
+          var r = g.getBoundingClientRect();
+          if (r.width < 50 || r.height < 50) return;
+          var hasActions = !!doc.querySelector(".vega-embed details");
+          w = Math.ceil(r.right + (hasActions ? 30 : 0));
+          h = Math.ceil(r.bottom + 4);
+          fit();
+        } catch (err) {
+          /* cross-origin chart: keep the authored size */
+        }
+      }
+
+      fit();
+      iframe.addEventListener("load", function () {
+        measure();
+        setTimeout(measure, 600);
+        setTimeout(measure, 1800);
+      });
+      if ("ResizeObserver" in window) new ResizeObserver(fit).observe(scaler);
+      else window.addEventListener("resize", fit);
+    });
+  }
+
   /* ------------------------------------------------------------------- Init */
   initTheme();
   initHeader();
@@ -885,6 +999,8 @@
   initProjects();
   initContact();
   initCase();
+  initGauges();
+  initVizFrames();
   $$("canvas[data-contour]").forEach(function (c) {
     new Contour(c);
   });

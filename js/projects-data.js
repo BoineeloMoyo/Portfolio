@@ -36,8 +36,7 @@ window.PORTFOLIO = {
       tools: ["Python", "Google Earth Engine", "matplotlib"],
       img: "assets/hailstorm.webp",
       href: "https://storymaps.com/stories/35aa56593a754a77899364fe622da5f4",
-      dest: "StoryMap",
-      featured: true
+      dest: "StoryMap"
     },
     {
       id: "green-spaces",
@@ -113,8 +112,22 @@ window.PORTFOLIO = {
       coords: "22.3°S 24.7°E",
       tools: ["R", "JavaScript", "Quarto", "HTML"],
       img: "assets/dash.webp",
-      href: "https://github.com/BoineeloMoyo/Quarto_Dashboard",
-      dest: "GitHub"
+      href: "https://quartodashboard-flax.vercel.app/",
+      dest: "Live dashboard"
+    },
+    {
+      id: "data-viz",
+      title: "Data Viz: ten unusual charts",
+      summary:
+        "A gallery of interactive, unconventional chart forms, each with a short note on what it focuses on and how it encodes the data. First up: Gaborone’s land cover as a waffle chart.",
+      category: "data-science",
+      place: "Gaborone, Botswana",
+      coords: "24.6°S 25.9°E",
+      tools: ["Python", "Altair", "Vega-Lite", "Plotly", "D3"],
+      img: "assets/data-viz.svg",
+      href: "pages/data_viz.html",
+      dest: "Gallery",
+      featured: true
     },
     {
       id: "niedersachsen-canopy",
