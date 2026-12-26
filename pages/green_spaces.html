@@ -1,93 +1,217 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
+<html lang="en" data-root="../">
+  <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Green Spaces Project</title>
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <link rel="stylesheet" href="../css/global.css">    
-    <link rel="stylesheet" href="../css/soils.css">
-</head>
-    <!-- Other meta tags, stylesheets, etc. -->
+    <title>Green Spaces Analysis in Kirchheim unter Teck | Boineelo Moyo</title>
+    <meta name="description" content="Case study: mapping the distribution and accessibility of green free spaces, and their link to well-being, in Kirchheim unter Teck near Stuttgart.">
+    <meta name="author" content="Boineelo Moyo">
+    <link rel="canonical" href="https://boineelomoyo.github.io/Portfolio/pages/green_spaces.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Boineelo Moyo">
+    <meta property="og:title" content="Green Spaces Analysis in Kirchheim unter Teck | Boineelo Moyo">
+    <meta property="og:description" content="Case study: mapping the distribution and accessibility of green free spaces, and their link to well-being, in Kirchheim unter Teck near Stuttgart.">
+    <meta property="og:url" content="https://boineelomoyo.github.io/Portfolio/pages/green_spaces.html">
+    <meta property="og:image" content="https://boineelomoyo.github.io/Portfolio/assets/greens.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:creator" content="@BoineeloMoyo">
+    <meta name="twitter:title" content="Green Spaces Analysis in Kirchheim unter Teck | Boineelo Moyo">
+    <meta name="twitter:description" content="Case study: mapping the distribution and accessibility of green free spaces, and their link to well-being, in Kirchheim unter Teck near Stuttgart.">
+    <meta name="twitter:image" content="https://boineelomoyo.github.io/Portfolio/assets/greens.png">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://boineelomoyo.github.io/Portfolio/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Projects",
+          "item": "https://boineelomoyo.github.io/Portfolio/pages/all_project.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Green free spaces in Kirchheim unter Teck",
+          "item": "https://boineelomoyo.github.io/Portfolio/pages/green_spaces.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "A conceptual analysis of green free spaces in Kirchheim unter Teck",
+      "description": "Case study: mapping the distribution and accessibility of green free spaces, and their link to well-being, in Kirchheim unter Teck near Stuttgart.",
+      "image": "https://boineelomoyo.github.io/Portfolio/assets/greens.png",
+      "dateCreated": "2021",
+      "author": {
+        "@id": "https://boineelomoyo.github.io/Portfolio/#person"
+      },
+      "about": [
+        "Green spaces",
+        "Urban planning",
+        "GIS",
+        "Accessibility analysis",
+        "Kirchheim unter Teck"
+      ],
+      "mainEntityOfPage": "https://boineelomoyo.github.io/Portfolio/pages/green_spaces.html",
+      "inLanguage": "en"
+    }
+  ]
+}
+    </script>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26' fill='none' stroke='%23a4683c' stroke-width='1.6'%3E%3Cellipse cx='13' cy='13' rx='10.5' ry='8.6' transform='rotate(-20 13 13)'/%3E%3Cellipse cx='12.2' cy='13.4' rx='6.3' ry='4.9' transform='rotate(-20 12.2 13.4)'/%3E%3Cellipse cx='11.6' cy='13.8' rx='2.4' ry='1.7' transform='rotate(-20 11.6 13.8)'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wdth,wght@75..100,300..800&display=swap" rel="stylesheet">
+    <script>
+      (function (d) {
+        var t = null;
+        try { t = localStorage.getItem("theme"); } catch (e) {}
+        if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        d.dataset.theme = t;
+        d.classList.add("js");
+        if (!("CSSViewTransitionRule" in window)) d.classList.add("no-vt");
+      })(document.documentElement);
+    </script>
+    <link rel="stylesheet" href="../css/site.css">
+
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-KDEZGFRWG4"></script>
     <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-KDEZGFRWG4');
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-KDEZGFRWG4');
     </script>
-<body>
+  </head>
 
-    <header>
-        <a href="../pages/all_project.html" class="logo">Back to All Projects</a>
-      </header>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
 
-    <div class="project-container">
-        <h1 class="project-title">A Conceptual Analysis of Green Free Spaces in Kircheim, Stuttgart.</h1>
-        <ul class="project-info-list">
-            <li><strong>Completed In:</strong> 2021</li>
-            <li><strong>Context:</strong> HFT in Collaboration with Wuestenrot Ass.</li>
-            <li><strong>Tools:</strong> ArcGIS Pro, QGIS, Python</li>
-        </ul>
-    
-        <div class="project-grid">
-            <!-- Block 1: Introduction, Objectives on Left, Image on Right -->
-            <div class="block left-block">
-                <h2>Introduction & Objectives</h2>
-                <p>This project explores the distribution, accessibility, and significance of green free spaces in the suburban municipality of 
-                    Kirchheim unter Teck. It examines how these spaces contribute to the happiness and well-being of residents, focusing on the 
-                    interplay between private, shared, and public free spaces. The study combines qualitative and quantitative methods to assess the 
-                    spatial and atmospheric qualities of these spaces, aiming to provide insights into their role as places of mental and physical 
-                    contentment. By analyzing urban patterns across selected neighborhoods, the project offers a deeper understanding of suburban 
-                    green infrastructure and its implications for quality of life.</p>
+    <header class="site-header">
+      <div class="wrap site-header__inner">
+        <a class="brand" href="../index.html" aria-label="Boineelo Moyo, home">
+          <svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+            <ellipse cx="13" cy="13" rx="10.5" ry="8.6" transform="rotate(-20 13 13)"/>
+            <ellipse cx="12.2" cy="13.4" rx="6.3" ry="4.9" transform="rotate(-20 12.2 13.4)"/>
+            <ellipse cx="11.6" cy="13.8" rx="2.4" ry="1.7" transform="rotate(-20 11.6 13.8)"/>
+          </svg>
+          <span>Boineelo Moyo</span>
+        </a>
 
-                    <div class="objectives">
-                        <h3>Objectives</h3>
-                        <ul>
-                            <li>Map the distribution of green free spaces in Kirchheim unter Teck.</li>
-                            <li>Analyze the accessibility of these spaces by various means of transport.</li>
-                            <li>Summarize the typical free space structure in suburban areas based on findings</li>
-                        </ul>
-                    </div>
-            </div>
+        <nav class="nav" id="nav" aria-label="Primary">
+          <a class="nav__link" href="../index.html#home">Home</a>
+          <a class="nav__link" href="../index.html#expertise">Expertise</a>
+          <a class="nav__link" href="all_project.html" aria-current="page">Projects</a>
+          <a class="nav__link" href="../index.html#experience">Experience</a>
+          <a class="nav__link" href="../index.html#contact">Contact</a>
+        </nav>
 
-            <div class="block right-block image">
-                <img src="../assets/greens.png" alt="Project Image">
-            </div>
-
-            <!-- Block 2: Methodology on Left, Workflow Image on Right -->
-            <div class="block left-block">
-                <h2>Methodology</h2>
-                <p>To understand the distribution and accessibility of green free spaces and their significance to
-                    happiness in suburbia, the following methodology was adopted, </p>
-            </div>
-            <div class="block right-block image">
-                <img src="../assets/greens.png" alt="Methodology Workflow">
-            </div>
-
+        <div class="header-tools">
+          <button type="button" class="icon-btn theme-toggle" aria-label="Switch theme">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+              <mask id="moon-mask"><rect width="24" height="24" fill="#fff"/><circle class="moon-mask" cx="17" cy="7" r="6" fill="#000"/></mask>
+              <circle class="sun-disc" cx="12" cy="12" r="5" fill="currentColor" stroke="none" mask="url(#moon-mask)"/>
+              <g class="sun-rays"><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g>
+            </svg>
+          </button>
+          <button type="button" class="icon-btn menu-btn" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+            <span></span><span></span>
+          </button>
         </div>
+      </div>
+      <span class="progress" aria-hidden="true"></span>
+    </header>
 
-        <!-- Results and Discussion Section -->
-        <div class="results-discussion">
-            <h2>Results & Discussion</h2>
-            <div class="results-images">
-                <img src="../assets/greens.png" alt="Result Image 1">
-                <img src="../assets/greens.png" alt="Result Image 2">
-                <img src="../assets/greens.png" alt="Result Image 3">
-                <img src="../assets/greens.png" alt="Result Image 4">
-            </div>
-            <div class="discussion">
-                <p>
-                    The findings illustrate the typology of green spaces in Kirchheim under Teck. Each image highlights specific aspects such as the distribution of forests, orchards, parks, and recreation areas, providing insights into their spatial structure and accessibility.
-                </p>
-                <p>
-                    The analysis suggests that forests dominate the green spaces, contributing significantly to the local ecosystem. Orchards and parks are evenly distributed across neighborhoods, enhancing recreational opportunities. Future planning should focus on improving the accessibility of nature reserves and cemeteries.
-                </p>
-            </div>
+    <main id="main">
+      <article>
+        <header class="page-hero" style="padding-bottom:0">
+          <canvas class="contour" data-contour data-seed="17" aria-hidden="true"></canvas>
+          <div class="wrap">
+            <p class="crumbs label" data-reveal><a href="../index.html">Home</a><span aria-hidden="true">/</span><a href="all_project.html">Projects</a><span aria-hidden="true">/</span><span>Case study</span></p>
+            <h1 class="display" data-reveal style="--i:1">A conceptual analysis of <strong>green free spaces</strong> in Kirchheim unter Teck</h1>
+            <p class="lede" data-reveal style="--i:2">How private, shared and public green spaces contribute to happiness and well-being in a suburban municipality near Stuttgart.</p>
+
+            <dl class="case-meta" data-reveal style="--i:3">
+              <div><dt class="label">Completed</dt><dd class="num">2021</dd></div>
+              <div><dt class="label">Context</dt><dd>HFT, in collaboration with Wuestenrot Ass.</dd></div>
+              <div><dt class="label">Tools</dt><dd>ArcGIS Pro, QGIS, Python</dd></div>
+              <div><dt class="label">Location</dt><dd class="num">Germany · 48.6°N 9.5°E</dd></div>
+            </dl>
+          </div>
+        </header>
+
+        <div class="wrap case-body">
+          <nav class="toc" aria-label="On this page">
+            <p class="label">On this page</p>
+            <ol>
+              <li><a href="#overview">Overview</a></li>
+              <li><a href="#results">Results</a></li>
+            </ol>
+          </nav>
+
+          <div>
+            <section class="case-section" id="overview">
+              <h2 class="title" data-reveal>Introduction and <strong>objectives</strong></h2>
+              <div class="prose" data-reveal>
+                <p>This project explores the distribution, accessibility and significance of green free spaces in the suburban municipality of Kirchheim unter Teck. It examines how these spaces contribute to the happiness and well-being of residents, focusing on the interplay between private, shared and public free spaces.</p>
+                <p>The study combines qualitative and quantitative methods to assess the spatial and atmospheric qualities of these spaces, aiming to provide insights into their role as places of mental and physical contentment. By analysing urban patterns across selected neighbourhoods, the project offers a deeper understanding of suburban green infrastructure and its implications for quality of life.</p>
+              </div>
+
+              <div class="case-hero case-hero--compact">
+                <figure class="figure">
+                  <button type="button" class="figure__btn" data-full="../assets/greens.png" aria-label="Enlarge figure: Green spaces assessment">
+                    <img src="../assets/greens.webp" alt="Map of green spaces in Kirchheim unter Teck" width="675" height="675">
+                  </button>
+                  <figcaption>Green spaces assessment, Kirchheim unter Teck.</figcaption>
+                </figure>
+              </div>
+
+              <h3 data-reveal>Objectives</h3>
+              <ul class="ticks" data-reveal>
+                <li>Map the distribution of green free spaces in Kirchheim unter Teck.</li>
+                <li>Analyse the accessibility of these spaces by various means of transport.</li>
+                <li>Summarise the typical free space structure in suburban areas based on the findings.</li>
+              </ul>
+            </section>
+
+            <section class="case-section" id="results">
+              <h2 class="title" data-reveal>Results and <strong>discussion</strong></h2>
+              <div class="prose" data-reveal>
+                <p>The findings illustrate the typology of green spaces in Kirchheim unter Teck: the distribution of forests, orchards, parks and recreation areas, with insights into their spatial structure and accessibility.</p>
+                <p>The analysis suggests that forests dominate the green spaces, contributing significantly to the local ecosystem. Orchards and parks are evenly distributed across neighbourhoods, enhancing recreational opportunities. Future planning should focus on improving the accessibility of nature reserves and cemeteries.</p>
+              </div>
+              <div class="more" data-reveal>
+                <a class="btn" href="https://www.academia.edu/85382251/GSS_Free_Spaces_Final_Report_Moyo_Nega_Banaditsch_Kalender" target="_blank" rel="noopener">Read the full report <svg class="arrow" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 11 11 3M4.5 3H11v6.5"/></svg></a>
+              </div>
+            </section>
+          </div>
         </div>
-            
-    </div>
-    
-</body>
+      </article>
+
+      <section class="wrap">
+        <nav class="pager" aria-label="More work">
+          <a href="soil_prj.html"><span class="label">Next case study</span><strong>Modelling soil erosion with the USLE</strong></a>
+          <a href="all_project.html"><span class="label">Back to</span><strong>All projects</strong></a>
+        </nav>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap site-footer__inner">
+        <p>© <span data-year>2026</span> Boineelo Moyo. All rights reserved.</p>
+        <a href="#main">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <script src="../js/site.js"></script>
+  </body>
 </html>
